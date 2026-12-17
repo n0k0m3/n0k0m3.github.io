@@ -1,0 +1,7 @@
+{{- /* A figure from the page bundle. Params: src, alt, caption, credit, plate ("true" puts it on a white plate). */ -}}
+{{- $r := .Page.Resources.Get (.Get "src") -}}
+{{- if not $r }}{{ errorf "fig: %q not found in %s" (.Get "src") .Page.File.Path }}{{ end -}}
+<figure class="fig{{ if eq (.Get "plate") "true" }} plate{{ end }}">
+  {{ partial "img.html" (dict "res" $r "alt" (.Get "alt") "sizes" "(min-width: 1100px) 656px, 100vw" "link" true) }}
+  {{- with .Get "caption" }}<figcaption>{{ . }}{{ with $.Get "credit" }} <span class="credit">{{ . }}</span>{{ end }}</figcaption>{{ end }}
+</figure>

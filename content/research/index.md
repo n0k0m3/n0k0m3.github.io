@@ -1,6 +1,7 @@
 ---
-layout: single
-title: Researches
+title: Research
+layout: research
+description: "Research by Minh Nguyen: synthetic health records, NeRF and Gaussian splatting for spacecraft, mutation rates, and language models."
 permalink: /research/
 bibliography: publication.bib
 nocite: |
@@ -9,6 +10,8 @@ type: hugo-md
 ---
 
 ## Privacy‑focused, longitudinal (temporal) generation of synthetic Electronics Health Records with Differential Privacy
+
+{{< fig src="ehr-pipeline.jpg" alt="Diagram of an ETL pipeline: MIMIC-III data from BigQuery, through Delta Lake landing and staging, to per-patient FHIR records, with Spark and Koalas on Kubernetes" caption="The ETL pipeline that the proposal reports as completed: MIMIC-III from BigQuery, through Delta Lake, to per-patient FHIR records." plate="true" >}}
 
 Electronic health records (EHRs) contain valuable information for medical research and analysis, but they also pose privacy risks for patients and providers. To address this challenge, this work aims to generate synthetic EHRs that preserve the features and patterns of real EHRs, including temporal features, while protecting the privacy of individuals.
 
@@ -20,13 +23,13 @@ The project involves four main steps:
 
 **Proposal/White Paper**
 
-[Download PDF](ehr.pdf)
-
 {{< pdfReader url="ehr.pdf" >}}
 
 **Keywords:** electronic health records, synthetic data, generative adversarial networks, differential privacy, temporal features.
 
 ## 3D Modeling of Resident Space Objects using Neural Radiance Fields
+
+{{< fig src="nerf-renders.jpg" alt="Nine renders of a satellite mock-up from a NeRF model, on black" caption="Fig. 10 of the paper. Renders of the 3D model, green screen, 10% light." >}}
 
 Resident space objects (RSOs) are non-cooperative objects in orbit that pose challenges for space debris removal, on-orbit servicing (OOS), and functionality identification. This work presents a novel application of neural radiance fields (NeRFs) to the problem of 3D reconstruction of RSOs from a set of 2D images. NeRFs are a deep learning technique that can learn high-fidelity 3D models from unstructured images by modeling the scene as a continuous function that maps 3D coordinates and viewing directions to colors and densities.
 
@@ -42,6 +45,8 @@ We adapt two variants of NeRF, Instant NeRF and D-NeRF, to the RSO domain and ev
 
 ## Determination of Mutation Rates using Double Stochastic Process.
 
+{{< fig src="mutation-heatmap.jpg" alt="Greyscale heatmap of modified relative errors by generation and number of plates" caption="Fig. 2 of the paper. Modified relative error by generation n and number of plates M." credit="Dshalalow et al. 2022, CC BY 4.0" plate="true" >}}
+
 Mutation rate is a key parameter in evolutionary biology and genetics, but it is difficult to estimate accurately. The most widely used method, Luria--Delbrück method, relies on a simplifying assumption that the number of new mutations in each time step depends only on the total population of bacteria in the previous time step. However, this assumption can lead to errors and biases, due to the inclusion of existing mutants and new mutants from previous time steps. While some can argue that the number of existing mutants and new mutants from previous time frame is negligible, we showed that this number can converge to infinity even with very small mutation rate.
 
 In this paper, we proposed a stochastic estimator that cover these issues of Luria--Delbrück's method, while also rigorously proved the convergence of the estimator in both probability and in L2-space, and validate the model empirically with experiments. Also, we expanded our estimator for the assumption that a microorganism can mutate or turn to 2 variants (which is a precursor to future research of an estimator for any finite n-variants), and showed that the estimator is also converge in probability, L2, and unbiased.
@@ -53,11 +58,3 @@ In this paper, we proposed a stochastic estimator that cover these issues of Lur
 {{< pdfReader url="https://mdpi-res.com/d_attachment/symmetry/symmetry-14-01701/article_deploy/symmetry-14-01701.pdf" >}}
 
 **Keywords:** mutation rate, Luria--Delbrück method, stochastic estimator, convergence analysis, empirical validation.
-
-### References
-
-Caruso, Basilio, Trupti Mahendrakar, Van Minh Nguyen, Ryan T. White, and Todd Steffen. 2023. "3D Reconstruction of Non-Cooperative Resident Space Objects Using Instant NGP-Accelerated NeRF and d-NeRF." <https://arxiv.org/abs/2301.09060>.
-
-Dshalalow, Jewgeni H., Van Minh Nguyen, Richard R. Sinden, and Ryan T. White. 2022. "Determination of Mutation Rates with Two Symmetric and Asymmetric Mutation Types." *Symmetry* 14 (8). <https://doi.org/10.3390/sym14081701>.
-
-Tikayat Ray, Archana, Anirudh Prabhakara Bhat, Ryan T. White, Van Minh Nguyen, Olivia J. Pinon Fischer, and Dimitri N. Mavris. 2023. "Examining the Potential of Generative Language Models for Aviation Safety Analysis: Case Study and Insights Using the Aviation Safety Reporting System (ASRS)." *Aerospace* 10 (9). <https://doi.org/10.3390/aerospace10090770>.

@@ -1,0 +1,37 @@
+{{- define "main" }}
+<header class="row g-head list-head">
+  <div class="main">
+    <h1>Research</h1>
+    <p class="dek">{{ len hugo.Data.publications }} publications, newest first. Below them are the write-ups of three research projects.</p>
+  </div>
+  <div class="note">
+    <ul class="topic-list">
+      <li><a href="#publications">Publications</a></li>
+      {{- range .Fragments.Headings }}{{ range .Headings }}{{ if eq .Level 2 }}<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>{{ end }}{{ end }}{{ end }}
+    </ul>
+  </div>
+</header>
+<section id="publications" aria-labelledby="h-pubs">
+  <div class="row section-head"><h2 class="main" id="h-pubs">Publications</h2></div>
+  <ol class="rows pubs">
+    {{- range hugo.Data.publications }}
+    <li class="row">
+      <div class="main">
+        {{- $href := .url | default (printf "https://doi.org/%s" .doi) }}
+        <a class="t" href="{{ $href }}">{{ .title }}</a>
+        <p class="authors">{{ partial "authors.html" . }}</p>
+      </div>
+      <div class="note">
+        <span class="venue">{{ .venue }}</span>{{ with .venue_detail }} {{ . }}{{ end }}, {{ .year }}
+        {{ partial "publinks.html" . }}
+      </div>
+    </li>
+    {{- end }}
+  </ol>
+</section>
+<section class="row g-body writeups" aria-label="Research write-ups">
+  <div class="main prose">
+    {{ .Content }}
+  </div>
+</section>
+{{- end }}
