@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gaming and Media on Minh Nguyen</title>
+		<link>https://n0k0m3.github.io/categories/gaming-and-media/</link>
+		<description>Recent content in Gaming and Media on Minh Nguyen</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 12 Oct 2023 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://n0k0m3.github.io/categories/gaming-and-media/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>WEB-DL from Disney Plus (Educational Guide)</title>
+				<link>https://n0k0m3.github.io/posts/media/disney-plus-ripping/</link>
+				<pubDate>Thu, 12 Oct 2023 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/media/disney-plus-ripping/</guid>
+				<description>&lt;p&gt;An educational guide on downloading WEB-DL quality streams from Disney Plus using L3 Widevine decryption. For personal backup and archival purposes only.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>NoPayStation: PS Vita Game Preservation on Linux</title>
+				<link>https://n0k0m3.github.io/posts/gaming/nopaystation-tutorial/</link>
+				<pubDate>Fri, 25 Aug 2023 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/gaming/nopaystation-tutorial/</guid>
+				<description>&lt;p&gt;A guide to using NoPayStation for PS Vita game preservation and backup, enabling legal owners to archive their digital purchases.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guide for hacking PSVita on Linux</title>
+				<link>https://n0k0m3.github.io/posts/ps_vita_hacking/</link>
+				<pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/ps_vita_hacking/</guid>
+				<description>FinalHE, a YAMT exFAT mount, and xdelta3 patches, all from Linux.</description>
+			</item>
+	</channel>
+</rss>

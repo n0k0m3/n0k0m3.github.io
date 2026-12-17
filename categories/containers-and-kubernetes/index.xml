@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Containers and Kubernetes on Minh Nguyen</title>
+		<link>https://n0k0m3.github.io/categories/containers-and-kubernetes/</link>
+		<description>Recent content in Containers and Kubernetes on Minh Nguyen</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 14 Feb 2024 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://n0k0m3.github.io/categories/containers-and-kubernetes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Running macOS in Docker (Headless with VNC)</title>
+				<link>https://n0k0m3.github.io/posts/containers/macos-docker-headless/</link>
+				<pubDate>Wed, 14 Feb 2024 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/containers/macos-docker-headless/</guid>
+				<description>&lt;p&gt;A streamlined guide to running macOS in Docker using Docker-OSX, with headless VNC access for servers and remote setups.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lightweight JupyterHub on k3s for Small Research Labs</title>
+				<link>https://n0k0m3.github.io/posts/containers/jupyterhub-kubernetes/</link>
+				<pubDate>Sun, 18 Jun 2023 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/containers/jupyterhub-kubernetes/</guid>
+				<description>&lt;p&gt;Deploy JupyterHub on a lightweight k3s Kubernetes cluster for small research labs and teams, without the overhead of full Kubernetes installations.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JupyterHub on Baremetal Kubernetes - Part 1 - Setting up cluster</title>
+				<link>https://n0k0m3.github.io/posts/nets-deployment/nets-deployment-1/</link>
+				<pubDate>Tue, 25 Apr 2023 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/nets-deployment/nets-deployment-1/</guid>
+				<description>Build a bare-metal Kubernetes cluster with NVIDIA DeepOps, as the base for a multi-user JupyterHub.</description>
+			</item>
+			<item>
+				<title>Tensorflow with GPU support in Docker</title>
+				<link>https://n0k0m3.github.io/posts/tensorflow_docker/</link>
+				<pubDate>Sun, 02 May 2021 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/tensorflow_docker/</guid>
+				<description>Run Jupyter and TensorFlow with GPU access in Docker on an Arch-based distro.</description>
+			</item>
+	</channel>
+</rss>

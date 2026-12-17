@@ -1,211 +1,180 @@
-
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://n0k0m3.github.io/projects/1_deep_learning/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/projects/2_data_analysis/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/projects/3_devops/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/projects/4_game_re/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/projects/5_self_hosting/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/projects/6_small_projects/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
     <loc>https://n0k0m3.github.io/categories/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/categories/homelab/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/tags/linux/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/tags/lxc/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/posts/homelab/multi-user-samba-nfs-zfs/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/tags/nfs/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://n0k0m3.github.io/categories/homelab-and-networking/</loc>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://n0k0m3.github.io/tags/linux/</loc>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://n0k0m3.github.io/tags/lxc/</loc>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://n0k0m3.github.io/</loc>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://n0k0m3.github.io/posts/homelab/multi-user-samba-nfs-zfs/</loc>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://n0k0m3.github.io/tags/nfs/</loc>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/proxmox/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/samba/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/storage/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/zfs/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/docker/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/homelab/truenas-migration/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/migration/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/networking/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/truenas/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/vlan/</loc>
-    <lastmod>2026-06-05T15:52:00-04:00</lastmod>
+    <lastmod>2025-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/cloudflare/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/categories/networking/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
+    <lastmod>2024-08-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/remote-access/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
+    <lastmod>2024-08-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/networking/cloudflared-tunnel-setup/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
+    <lastmod>2024-08-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/ssh/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
+    <lastmod>2024-08-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/tunnel/</loc>
-    <lastmod>2026-06-05T15:56:02-04:00</lastmod>
+    <lastmod>2024-08-17T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://n0k0m3.github.io/categories/development/</loc>
-    <lastmod>2026-06-05T15:56:06-04:00</lastmod>
+    <loc>https://n0k0m3.github.io/categories/code-and-data/</loc>
+    <lastmod>2024-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/python/</loc>
-    <lastmod>2026-06-05T15:56:06-04:00</lastmod>
+    <lastmod>2024-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/shell/</loc>
-    <lastmod>2026-06-05T15:56:06-04:00</lastmod>
+    <lastmod>2024-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/subprocess/</loc>
-    <lastmod>2026-06-05T15:56:06-04:00</lastmod>
+    <lastmod>2024-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/tips/</loc>
-    <lastmod>2026-06-05T15:56:06-04:00</lastmod>
+    <lastmod>2024-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/development/python-shlex-subprocess/</loc>
-    <lastmod>2026-06-05T15:56:06-04:00</lastmod>
+    <lastmod>2024-05-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://n0k0m3.github.io/categories/containers/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <loc>https://n0k0m3.github.io/categories/containers-and-kubernetes/</loc>
+    <lastmod>2024-02-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/headless/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2024-02-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/macos/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2024-02-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/qemu/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2024-02-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/containers/macos-docker-headless/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2024-02-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/virtualization/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2024-02-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/ffmpeg/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2023-10-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://n0k0m3.github.io/categories/media/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <loc>https://n0k0m3.github.io/categories/gaming-and-media/</loc>
+    <lastmod>2023-10-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/streaming/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2023-10-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/tutorial/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2023-10-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/web-dl/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2023-10-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/media/disney-plus-ripping/</loc>
-    <lastmod>2026-06-05T15:56:13-04:00</lastmod>
+    <lastmod>2023-10-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/game-preservation/</loc>
-    <lastmod>2026-06-05T15:56:10-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/categories/gaming/</loc>
-    <lastmod>2026-06-05T15:56:10-04:00</lastmod>
+    <lastmod>2023-08-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/nopaystation/</loc>
-    <lastmod>2026-06-05T15:56:10-04:00</lastmod>
+    <lastmod>2023-08-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/gaming/nopaystation-tutorial/</loc>
-    <lastmod>2026-06-05T15:56:10-04:00</lastmod>
+    <lastmod>2023-08-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/ps-vita/</loc>
-    <lastmod>2026-06-05T15:56:10-04:00</lastmod>
+    <lastmod>2023-08-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/helm/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2023-06-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/jupyter/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/jupyterhub/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2023-06-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/k3s/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2023-06-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/kubernetes/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2023-06-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/containers/jupyterhub-kubernetes/</loc>
-    <lastmod>2026-06-05T15:55:58-04:00</lastmod>
+    <lastmod>2023-06-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/nets-deployment/nets-deployment-1/</loc>
-    <lastmod>2023-10-12T22:39:09-04:00</lastmod>
+    <lastmod>2023-04-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/keycloak/</loc>
-    <lastmod>2023-10-12T22:39:09-04:00</lastmod>
+    <lastmod>2023-04-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://n0k0m3.github.io/categories/kubernetes/</loc>
-    <lastmod>2023-10-12T22:39:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/categories/setting-up-arch/</loc>
+    <loc>https://n0k0m3.github.io/categories/linux-desktop/</loc>
     <lastmod>2023-01-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/setting_up_arch/bug_fixes/</loc>
     <lastmod>2022-05-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/ps_vita_hacking/</loc>
-    <lastmod>2023-10-12T22:13:32-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/categories/personal-projects/</loc>
-    <lastmod>2023-10-12T22:13:32-04:00</lastmod>
+    <lastmod>2022-04-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/psvita/</loc>
-    <lastmod>2023-10-12T22:13:32-04:00</lastmod>
+    <lastmod>2022-04-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/setting_up_arch/tips_and_tricks/</loc>
     <lastmod>2022-05-03T00:00:00+00:00</lastmod>
@@ -223,28 +192,28 @@
     <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/plotly/</loc>
-    <lastmod>2023-10-12T22:06:45-04:00</lastmod>
+    <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/categories/projects/</loc>
-    <lastmod>2023-10-12T22:06:45-04:00</lastmod>
+    <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/protondb/</loc>
-    <lastmod>2023-10-12T22:06:45-04:00</lastmod>
+    <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/steam-deck/</loc>
-    <lastmod>2023-10-12T22:06:45-04:00</lastmod>
+    <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/steamos/</loc>
-    <lastmod>2023-10-12T22:06:45-04:00</lastmod>
+    <lastmod>2023-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/gpu/</loc>
-    <lastmod>2023-10-12T22:13:32-04:00</lastmod>
+    <lastmod>2022-04-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/tensorflow/</loc>
-    <lastmod>2023-10-12T22:13:32-04:00</lastmod>
+    <lastmod>2022-04-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/posts/tensorflow_docker/</loc>
-    <lastmod>2023-10-12T22:13:32-04:00</lastmod>
+    <lastmod>2022-04-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/tags/vfio/</loc>
     <lastmod>2022-04-25T00:00:00+00:00</lastmod>
@@ -254,26 +223,14 @@
   </url><url>
     <loc>https://n0k0m3.github.io/personal-setup/readme/</loc>
   </url><url>
-    <loc>https://n0k0m3.github.io/about/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
-  </url><url>
-    <loc>https://n0k0m3.github.io/archives/</loc>
-    <lastmod>2023-10-13T12:49:44-04:00</lastmod>
-  </url><url>
     <loc>https://n0k0m3.github.io/personal-setup/</loc>
   </url><url>
     <loc>https://n0k0m3.github.io/projects/</loc>
-    <lastmod>2023-10-13T12:50:09-04:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/research/</loc>
-    <lastmod>2023-10-14T20:03:51-04:00</lastmod>
   </url><url>
     <loc>https://n0k0m3.github.io/resume/</loc>
   </url><url>
-    <loc>https://n0k0m3.github.io/search/</loc>
-    <lastmod>2023-10-12T19:58:34-04:00</lastmod>
-  </url><url>
     <loc>https://n0k0m3.github.io/projects/shopify/</loc>
-    <lastmod>2023-10-12T22:06:45-04:00</lastmod>
   </url>
 </urlset>

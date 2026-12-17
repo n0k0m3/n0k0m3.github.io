@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Linux Desktop on Minh Nguyen</title>
+		<link>https://n0k0m3.github.io/categories/linux-desktop/</link>
+		<description>Recent content in Linux Desktop on Minh Nguyen</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 16 Jan 2023 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://n0k0m3.github.io/categories/linux-desktop/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Setting up Arch - Part 5 - Bugs Fixes</title>
+				<link>https://n0k0m3.github.io/posts/setting_up_arch/bug_fixes/</link>
+				<pubDate>Tue, 03 May 2022 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/setting_up_arch/bug_fixes/</guid>
+				<description>OBS flicker on Intel graphics, and how to clear a Goodix fingerprint sensor.</description>
+			</item>
+			<item>
+				<title>Setting up Arch - Part 4 - Tips and Tricks</title>
+				<link>https://n0k0m3.github.io/posts/setting_up_arch/tips_and_tricks/</link>
+				<pubDate>Thu, 18 Nov 2021 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/setting_up_arch/tips_and_tricks/</guid>
+				<description>fstab mounts with user permissions, and NTFS with the kernel NTFS3 driver.</description>
+			</item>
+			<item>
+				<title>Setting up Arch - Part 3 - Post-Installation Setup</title>
+				<link>https://n0k0m3.github.io/posts/setting_up_arch/post_install/</link>
+				<pubDate>Wed, 17 Nov 2021 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/setting_up_arch/post_install/</guid>
+				<description>zsh4humans, Nextcloud, pacman and makepkg settings, and a package list to compare installs.</description>
+			</item>
+			<item>
+				<title>Setting up Arch - Part 2 - `systemd` hooks with FIDO2 unlock</title>
+				<link>https://n0k0m3.github.io/posts/setting_up_arch/systemd_setup/systemd_setup/</link>
+				<pubDate>Tue, 16 Nov 2021 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/setting_up_arch/systemd_setup/systemd_setup/</guid>
+				<description>systemd init hooks, a Plymouth splash, and LUKS2 unlock with a FIDO2 key.</description>
+			</item>
+			<item>
+				<title>Setting up Arch - Part 1 - Swap on BTRFS</title>
+				<link>https://n0k0m3.github.io/posts/setting_up_arch/setting_up_arch/</link>
+				<pubDate>Mon, 15 Nov 2021 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/setting_up_arch/setting_up_arch/</guid>
+				<description>Hide GRUB at boot and add swap on BTRFS after the install.</description>
+			</item>
+			<item>
+				<title>VFIO Single GPU Passthrough Guide on Linux</title>
+				<link>https://n0k0m3.github.io/posts/single_gpu_passthrough_guide/</link>
+				<pubDate>Sat, 01 May 2021 00:00:00 +0000</pubDate>
+				<guid>https://n0k0m3.github.io/posts/single_gpu_passthrough_guide/</guid>
+				<description>Pass your only GPU to a Windows VM with VFIO and libvirt hooks.</description>
+			</item>
+	</channel>
+</rss>
