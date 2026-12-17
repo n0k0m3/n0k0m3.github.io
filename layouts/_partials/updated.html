@@ -1,0 +1,6 @@
+{{- /* Returns true when the page has an update date (lastmod or last_modified_at) on a later day than its publish date. */ -}}
+{{- $u := false -}}
+{{- if and (not .Lastmod.IsZero) (not .Date.IsZero) -}}
+{{- if gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}{{ $u = true }}{{ end -}}
+{{- end -}}
+{{- return $u -}}

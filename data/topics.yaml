@@ -1,0 +1,17 @@
+# The 5 guide topics, in the order of the Guides page. A post's topic is its first `categories` value.
+# Posts in a submodule cannot change their front matter, so `overrides` sets their topic and summary,
+# keyed by the file path relative to content/.
+order:
+  - Homelab and networking
+  - Containers and Kubernetes
+  - Linux desktop
+  - Gaming and media
+  - Code and data
+
+overrides:
+  posts/small-projects/ProtonDB_Analysis/index.md:
+    topic: Code and data
+    summary: Which distros ProtonDB reports come from, and if the Steam Deck changed the mix.
+    headingShift: -1   # its sections start at ###
+
+# Old category pages redirect to the Guides page (aliases in content/posts/_index.md).

@@ -1,0 +1,9 @@
+{{- /* Flat table of contents: the headings at the highest level that the page uses (h1 in a few old posts, else h2). */ -}}
+{{- $min := 9 -}}
+{{- range $id, $h := .Fragments.HeadingsMap }}{{ if and $h.Title (lt $h.Level $min) }}{{ $min = $h.Level }}{{ end }}{{ end -}}
+{{- if lt $min 9 -}}
+<nav class="toc" aria-label="Contents">
+  <div class="label">Contents</div>
+  <ol>{{ partial "toc-walk.html" (dict "list" .Fragments.Headings "min" $min) }}</ol>
+</nav>
+{{- end -}}

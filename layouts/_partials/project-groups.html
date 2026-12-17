@@ -1,0 +1,4 @@
+{{- /* Links to each project group on the Projects page. */ -}}
+<ul class="topic-list">
+  {{- range hugo.Data.projects.groups }}<li><a href="#{{ .id }}">{{ .name }}</a></li>{{ end }}
+</ul>

@@ -1,0 +1,8 @@
+{{- /* Headings in Markdown: a link to copy for each section, and an optional level shift
+       (front matter `headingShift`, or data/topics.yaml for submodule posts) for old posts that use "#" for their sections. */ -}}
+{{- $shift := .Page.Params.headingShift | default 0 -}}
+{{- with .Page.File }}{{ with index hugo.Data.topics.overrides .Path }}{{ with .headingShift }}{{ $shift = . }}{{ end }}{{ end }}{{ end -}}
+{{- $level := add .Level (int $shift) -}}
+{{- if lt $level 2 }}{{ $level = 2 }}{{ end -}}{{/* the page template owns the only h1 */}}
+{{- if gt $level 6 }}{{ $level = 6 }}{{ end -}}
+<h{{ $level }} id="{{ .Anchor }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ .Text }}{{ if and (ge $level 2) (le $level 3) }} <a class="self" href="#{{ .Anchor }}" aria-label="Link to this section"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6.5 9.5l3-3M7 4.5l1.2-1.2a2.6 2.6 0 013.6 3.6L10.6 8.1M9 11.5l-1.2 1.2a2.6 2.6 0 01-3.6-3.6L5.4 7.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>{{ end }}</h{{ $level }}>

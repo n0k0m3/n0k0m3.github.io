@@ -1,0 +1,17 @@
+{{- define "main" }}
+<header class="row g-head list-head">
+  <div class="main">
+    <h1>Projects</h1>
+    <p class="dek">Code, data and infrastructure that I built, in {{ len hugo.Data.projects.groups }} groups. Most link to a repository on GitHub.</p>
+    {{- /* Narrow screens: the group list folds into one row, so the first project shows on the first screen. */}}
+    <details class="toc-narrow groups"><summary>Groups</summary>{{ partial "project-groups.html" . }}</details>
+  </div>
+  <div class="note toc-wide">{{ partial "project-groups.html" . }}</div>
+</header>
+{{- range hugo.Data.projects.groups }}
+<section class="topic-group" id="{{ .id }}" aria-labelledby="h-{{ .id }}">
+  <div class="row section-head"><h2 class="main" id="h-{{ .id }}">{{ .name }}</h2></div>
+  {{- range .items }}{{ partial "project.html" (dict "p" .) }}{{ end }}
+</section>
+{{- end }}
+{{- end }}

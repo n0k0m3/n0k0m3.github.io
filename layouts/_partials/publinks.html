@@ -1,0 +1,6 @@
+{{- /* Links of a publication. Context: one entry of data/publications.yaml. */ -}}
+<span class="more">
+  {{- with .url }}<a href="{{ . }}">{{ $.url_label | default "Paper" }}</a>{{ end -}}
+  {{- with .pdf }}<a href="{{ . }}">PDF</a>{{ end -}}
+  {{- with .doi }}<a href="https://doi.org/{{ . }}">DOI</a>{{ end -}}
+</span>

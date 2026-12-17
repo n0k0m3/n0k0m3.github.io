@@ -1,0 +1,14 @@
+<header class="top">
+  <a class="brand" href="{{ "/" | relURL }}" aria-label="{{ site.Params.identity.handle }}, home">
+    {{- with resources.Get "nkm-mark.png" }}<img src="{{ .RelPermalink }}" width="30" height="30" alt="">{{ end -}}
+    <span>{{ site.Params.identity.handle }}</span>
+  </a>
+  <nav aria-label="Main">
+    <ul class="nav">
+      {{- range site.Menus.main }}
+      {{- $here := and (hasPrefix .URL "/") (hasSuffix .URL "/") (hasPrefix $.RelPermalink (.URL | relURL)) }}
+      <li><a href="{{ .URL | relURL }}"{{ if $here }} aria-current="page"{{ end }}>{{ .Name }}{{ if hasSuffix .URL ".pdf" }} <span class="kind">PDF</span>{{ end }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>

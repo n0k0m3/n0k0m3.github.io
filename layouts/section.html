@@ -1,0 +1,8 @@
+{{- define "main" }}
+<header class="row g-head list-head"><div class="main"><h1>{{ .Title }}</h1>{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}</div></header>
+<ul class="rows">
+  {{- range .Pages.ByDate.Reverse }}
+  <li class="row"><div class="main"><a class="t" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a><p>{{ partial "summary.html" . }}</p></div><div class="note">{{ if not .Date.IsZero }}<span class="label">{{ .Date.Format "Jan 2, 2006" }}</span>{{ end }}</div></li>
+  {{- end }}
+</ul>
+{{- end }}

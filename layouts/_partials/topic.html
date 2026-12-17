@@ -1,0 +1,5 @@
+{{- /* Returns the guide topic of a page: a submodule override from data/topics.yaml, else the first category. */ -}}
+{{- $t := "" -}}
+{{- with .File }}{{ with index hugo.Data.topics.overrides .Path }}{{ $t = .topic }}{{ end }}{{ end -}}
+{{- if not $t }}{{ with .Params.categories }}{{ $t = index . 0 }}{{ end }}{{ end -}}
+{{- return $t -}}

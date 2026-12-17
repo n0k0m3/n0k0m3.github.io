@@ -1,0 +1,109 @@
+# The owner's publications, newest first. Source: content/resume/resume/references.bib (2025).
+# Links were checked on 2026-12-17. `home: true` puts the entry on the home page with its figure.
+# `owner` is the index (from 0) of the owner in `authors`; the templates set that name in bold.
+- id: gsplat-2024
+  title: "Characterizing Satellite Geometry via Accelerated 3D Gaussian Splatting"
+  authors: ["Van Minh Nguyen", "Emma Sandidge", "Trupti Mahendrakar", "Ryan T. White"]
+  owner: 0
+  venue: "Aerospace"
+  venue_detail: "11 (3), 183"
+  kind: journal
+  year: 2024
+  url: "https://www.mdpi.com/2226-4310/11/3/183"
+  doi: "10.3390/aerospace11030183"
+  summary: "3D Gaussian splatting learns a model of an unknown satellite fast enough to train on current spaceflight hardware."
+  home: true
+  figure:
+    src: "figures/gsplat-comparison.jpg"
+    alt: "Grid of satellite renders: ground truth against NeRF, D-NeRF, Instant NeRF, 3DGS and 4DGS for four test cases"
+    caption: "Fig. 5. Renders against ground truth, 4 cases"
+    credit: "Figure: Nguyen et al. 2024, CC BY 4.0"
+    wide: true
+
+- id: ml4cmh-2024
+  title: "Natural Language Explanations for Suicide Risk Classification Using Large Language Models"
+  authors: ["William Stern", "Seng Jhing Goh", "Nasheen Nur", "Patrick J. Aragon", "Thomas Mercer", "Siddhartha Bhattacharyya", "Chiradeep Sen", "Van Minh Nguyen"]
+  owner: 7
+  venue: "Machine Learning for Cognitive and Mental Health Workshop (ML4CMH) at AAAI 2024"
+  venue_detail: "pp. 74–83"
+  kind: workshop
+  year: 2024
+  url: "https://ceur-ws.org/Vol-3649/Paper5.pdf"
+  url_label: "PDF"
+
+- id: aviation-2023
+  title: "Examining the Potential of Generative Language Models for Aviation Safety Analysis: Case Study and Insights Using the Aviation Safety Reporting System (ASRS)"
+  authors: ["Archana Tikayat Ray", "Anirudh Prabhakara Bhat", "Ryan T. White", "Van Minh Nguyen", "Olivia J. Pinon Fischer", "Dimitri N. Mavris"]
+  owner: 3
+  venue: "Aerospace"
+  venue_detail: "10 (9), 770"
+  kind: journal
+  year: 2023
+  url: "https://www.mdpi.com/2226-4310/10/9/770"
+  doi: "10.3390/aerospace10090770"
+  summary: "ChatGPT writes incident synopses and names human factors in ASRS reports; the study compares them with safety analysts."
+  home: true
+  figure:
+    src: "figures/aviation-confusion.jpg"
+    alt: "Normalized confusion matrix of human factors issues named by safety analysts and by ChatGPT"
+    caption: "Fig. 6. Human factors, analysts against ChatGPT"
+    credit: "Figure: Tikayat Ray et al. 2023, CC BY 4.0"
+    plate: true
+
+- id: icmla-2023
+  title: "Conceptualizing Suicidal Behavior: Utilizing Explanations of Predicted Outcomes to Analyze Longitudinal Social Media Data"
+  authors: ["Van Minh Nguyen", "Nasheen Nur", "William Stern", "Thomas Mercer", "Chiradeep Sen", "Siddhartha Bhattacharyya", "Victor Tumbiolo", "Seng Jhing Goh"]
+  owner: 0
+  venue: "IEEE International Conference on Machine Learning and Applications (ICMLA)"
+  venue_detail: "pp. 37–44"
+  kind: conference
+  year: 2023
+  url: "https://arxiv.org/abs/2312.08299"
+  url_label: "arXiv"
+  doi: "10.1109/ICMLA58977.2023.00316"
+
+- id: promsemble-2023
+  title: "promSEMBLE: Hard Pattern Mining and Ensemble Learning for Detecting DNA Promoter Sequences"
+  authors: ["Bindi M. Nagda", "Van Minh Nguyen", "Ryan T. White"]
+  owner: 1
+  venue: "IEEE/ACM Transactions on Computational Biology and Bioinformatics"
+  venue_detail: "21 (1), 208–214"
+  kind: journal
+  year: 2023
+  doi: "10.1109/TCBB.2023.3339597"
+
+- id: nerf-2023
+  title: "3D Reconstruction of Non-cooperative Resident Space Objects using Instant NGP-accelerated NeRF and D-NeRF"
+  authors: ["Basilio Caruso", "Trupti Mahendrakar", "Van Minh Nguyen", "Ryan T. White", "Todd Steffen"]
+  owner: 2
+  venue: "33rd AAS/AIAA Space Flight Mechanics Meeting"
+  kind: conference
+  year: 2023
+  url: "https://arxiv.org/abs/2301.09060"
+  url_label: "arXiv"
+  pdf: "https://arxiv.org/pdf/2301.09060"
+  summary: "NeRF models of a spacecraft mock-up, built from 2D images taken in the ORION lab under different light."
+  home: true
+  figure:
+    src: "figures/nerf-renders.jpg"
+    alt: "Nine renders of a satellite mock-up from a NeRF model, on black"
+    caption: "Fig. 10. Model renders, green screen, 10% light"
+
+- id: symmetry-2022
+  title: "Determination of Mutation Rates with Two Symmetric and Asymmetric Mutation Types"
+  authors: ["Jewgeni H. Dshalalow", "Van Minh Nguyen", "Richard R. Sinden", "Ryan T. White"]
+  owner: 1
+  venue: "Symmetry"
+  venue_detail: "14 (8), 1701"
+  kind: journal
+  year: 2022
+  url: "https://www.mdpi.com/2073-8994/14/8/1701"
+  doi: "10.3390/sym14081701"
+  summary: "An estimator for mutation rates that converges in mean square and is asymptotically unbiased, also for two mutation types."
+  home: true
+  figure:
+    src: "figures/mutation-heatmap.jpg"
+    alt: "Greyscale heatmap of modified relative errors by generation and number of plates"
+    caption: "Fig. 2. Relative error by generation and plates"
+    credit: "Figure: Dshalalow et al. 2022, CC BY 4.0"
+    plate: true

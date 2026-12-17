@@ -1,0 +1,17 @@
+{{- define "main" }}
+{{- $updated := partial "updated.html" . }}
+<article>
+  <header class="row g-head">
+    <div class="main"><h1>{{ .Title | markdownify }}</h1></div>
+    <ul class="note meta-list label">
+      {{- if not .Date.IsZero }}<li>Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></li>{{ end }}
+      {{- if $updated }}<li>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></li>{{ end }}
+      <li>{{ .ReadingTime }} min read</li>
+    </ul>
+  </header>
+  <div class="row g-body">
+    <div class="main prose">{{ .Content }}</div>
+    <div class="note">{{ if gt .WordCount 1000 }}{{ partial "toc.html" . }}{{ end }}</div>
+  </div>
+</article>
+{{- end }}

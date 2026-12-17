@@ -1,0 +1,135 @@
+# Projects, in the 6 groups of the old projects pages. The text is a short rewrite of those pages
+# (draft for the owner to review, design/content-review.md). `featured: true` puts a project on the
+# home page. `old` is the old group page; it now redirects to /projects/ (content/projects/_index.md).
+groups:
+  - id: deep-learning
+    name: Deep learning
+    old: /projects/1_deep_learning/
+    items:
+      - name: Deep Transformer Soft Actor-Critic Network for Reinforcement Learning
+        url: https://github.com/sesem738/Frankenstein
+        text: A Transformer as the memory module of both the actor and the critic networks in Soft Actor-Critic, with hyperparameter tuning for SAC.
+        tools: Reinforcement learning, Transformers
+      - name: Sentiment Analysis on MyAnimeList User Ratings
+        url: https://github.com/n0k0m3/rnn-mal-sentiment
+        text: Predicts a user's rating from the review text. The data comes from a self-hosted REST API with a Redis cache, in Docker. An ensemble of RNN with LSTM, CNN, and CNN with Word2Vec reached 94% validation accuracy.
+        tools: RNN, LSTM, CNN, Word2Vec, Redis, Docker
+      - name: Classification of Extended MNIST using Persistent Homology
+        url: https://colab.research.google.com/drive/18z161k3diYO6sNVBfiKH8uGqbrekxMPN?usp=sharing#scrollTo=0Y6rquBvdjEG
+        url_label: Colab notebook
+        text: Persistent homology and PCA cut the features of handwritten characters from 784 to 35 and keep 99% of the variance. A shallow network with 3 hidden layers reached 97% training and 91% test accuracy.
+        tools: giotto-ai, scikit-learn, NumPy, TensorFlow/Keras
+      - name: Utilization of CNN in speech recognition
+        url: https://colab.research.google.com/drive/1KCJjwgW6VDlANLmXYTotatk2xux3nw0N?usp=sharing
+        url_label: Colab notebook
+        text: Classifies Google Speech Commands with CNNs on audio turned into image features, with augmentation. An ensemble of LeNet, MiniGoogleNet and AlexNet reached 91% validation accuracy.
+        tools: CNN, audio augmentation
+
+  - id: data-analysis
+    name: Data analysis
+    old: /projects/2_data_analysis/
+    items:
+      - name: ProtonDB Linux analysis
+        url: /posts/small-projects/protondb_analysis/
+        url_label: Analysis
+        text: Which Linux distributions people report from on ProtonDB since 2019, and whether the Steam Deck changed the mix. From December 2019 to October 2023, Arch-based distros rose from 38.0% to 47.8% of reports, and Debian-based distros fell from 51.2% to 36.4%.
+        tools: Python, pandas, Plotly
+        featured: true
+        chart: protondb
+      - name: Spotify API Audio Feature Analysis
+        url: https://github.com/n0k0m3/Spotify-API-Audio-Feature-Analysis
+        text: Predicts Spotify's audio features from mined audio samples turned into images, to find out what each feature measures.
+        tools: Audio data, image features
+      - name: Shopify Fall 2022 Data Science Intern Challenge
+        url: /projects/shopify/
+        url_label: Solution
+        text: My answer to Shopify's data science challenge for the Fall 2022 internship, with interactive charts.
+        tools: Python, pandas, Plotly
+
+  - id: mlops
+    name: MLOps and data science infrastructure
+    old: /projects/3_devops/
+    items:
+      - name: Jupyter image with Spark and Delta Lake
+        url: https://github.com/n0k0m3/pyspark-notebook-deltalake-docker
+        text: A Jupyter image that copies the Databricks runtime, with Spark/PySpark 3.2 and Delta Lake 1.1 on NVIDIA's RAPIDS base image. A monthly job rebuilds it from upstream jupyter/docker-stacks and pushes it to Docker Hub and ghcr.io.
+        tools: Docker, Spark, Delta Lake, RAPIDS, GitHub Actions
+        featured: true
+      - name: JupyterHub on bare-metal Kubernetes
+        url: /posts/nets-deployment/nets-deployment-1/
+        url_label: Guide, part 1
+        text: The research cluster of the Neural Transmissions Lab at Florida Tech, with Kubernetes on Ubuntu Server, multi-user JupyterHub with GPUs, and Keycloak for access control. I built and ran it alone (2022–2024).
+        tools: Kubernetes, NVIDIA DeepOps, JupyterHub, Keycloak
+        featured: true
+        guide: /posts/nets-deployment/nets-deployment-1/
+      - name: Docker container for Data Science
+        url: https://github.com/n0k0m3/datascience-notebook-docker
+        text: A data science image based on the Jupyter docker-stack jupyter/datascience-notebook.
+        tools: Docker, Jupyter
+
+  - id: game-re
+    name: Game reverse engineering and data mining
+    old: /projects/4_game_re/
+    items:
+      - name: Date A Live Spirit Pledge assets decryption tool
+        url: https://github.com/n0k0m3/DALSP-Assets-Decryption-tool
+        text: Reverse-engineers the mobile game with Ghidra (static analysis) and Frida (dynamic analysis), re-implements its decryption in Python, and converts PowerVR and Ericsson texture formats to PNG and JPEG.
+        tools: Ghidra, Frida, Python
+      - name: Date A Live Spirit Pledge data mining
+        url: https://github.com/n0k0m3/DateALiveData
+        text: A cron job in GitHub Actions fetches, decrypts and mines new game content with the tool above. Mined data includes Live2D assets for Live2DViewerEX and the dating routes.
+        tools: GitHub Actions
+        more:
+          - name: Live2D assets
+            url: https://github.com/n0k0m3/DALSP-Live2D
+          - name: Dating routes
+            url: https://github.com/n0k0m3/DALSP-Dating-Routes-Dump
+      - name: Azur Lane scripts autopatcher
+        url: https://github.com/n0k0m3/Azur-Lane-Scripts-Autopatcher
+        text: Patches the game logic of the Azur Lane client automatically.
+        tools: Reverse engineering
+      - name: Arknights assets decryption
+        url: https://github.com/n0k0m3/Arknights-Lua-Decrypter
+        text: Gets the AES key with Frida and decrypts the game assets.
+        tools: Frida
+
+  - id: self-hosting
+    name: Self-hosting
+    old: /projects/5_self_hosting/
+    items:
+      - name: Vaultwarden on Cloudflare
+        url: https://github.com/n0k0m3/vaultwarden_cloudflare
+        text: A turn-key way to self-host Bitwarden through Cloudflare Tunnel, for people without a static IP.
+        tools: Docker Compose, Vaultwarden, Cloudflare Tunnel
+        featured: true
+        guide: /posts/networking/cloudflared-tunnel-setup/
+      - name: Docker Compose for Docker-OSX
+        url: https://github.com/n0k0m3/docker-osx-compose
+        text: Runs macOS in Docker with one docker-compose file, for security research.
+        tools: Docker Compose, QEMU
+        guide: /posts/containers/macos-docker-headless/
+      - name: WandB self-hosting license generator
+        url: https://github.com/n0k0m3/wandb_local_lic
+        text: For education only. Generates a license for a self-hosted WandB server.
+        tools: Python
+
+  - id: small-tools
+    name: Small tools
+    old: /projects/6_small_projects/
+    items:
+      - name: Library Genesis torrent scraper
+        url: https://github.com/n0k0m3/Personal-Setup/blob/main/Libgen_torrent_scrape/
+        text: Finds the Library Genesis torrents that need seeders, for preservation. Not for piracy.
+        tools: Python
+      - name: Jpopsuki torrent scraper
+        url: https://github.com/n0k0m3/jpopsuki-scraping
+        text: Finds small torrents on the Jpopsuki music tracker, to build seed points. Not for piracy.
+        tools: Python
+      - name: Pwned password checker
+        url: https://github.com/n0k0m3/bitwarden-haveibeenpwned
+        text: Checks the passwords of a Bitwarden export against the haveibeenpwned.com API.
+        tools: Python
+      - name: ReVanced build action
+        url: https://github.com/n0k0m3/revanced-build-template
+        text: For education only. Builds ReVanced, a modded YouTube app for Android, with one click in GitHub Actions.
+        tools: GitHub Actions

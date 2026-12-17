@@ -1,0 +1,7 @@
+{{- /* One plain-text description for <meta>, used by head.html. */ -}}
+{{- $d := "" -}}
+{{- with .Description }}{{ $d = . }}{{ end -}}
+{{- if not $d }}{{ with .RawSummary }}{{ $d = . }}{{ end }}{{ end -}}
+{{- if and (not $d) .IsPage }}{{ $d = .Summary | plainify | htmlUnescape }}{{ end -}}
+{{- if not $d }}{{ $d = site.Params.description }}{{ end -}}
+{{- trim ($d | plainify | truncate 180) " \n" -}}

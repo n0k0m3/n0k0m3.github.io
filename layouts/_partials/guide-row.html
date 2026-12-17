@@ -1,0 +1,13 @@
+{{- /* One guide in a list. Params: page, topic (bool: show the topic link). */ -}}
+{{- $p := .page }}
+{{- $topic := partial "topic.html" $p }}
+<li class="row" data-search="{{ lower (printf "%s %s %s %s" ($p.Title | plainify) (partial "summary.html" $p) $topic (delimit ($p.Params.tags | default slice) " ")) }}">
+  <div class="main">
+    <a class="t" href="{{ $p.RelPermalink }}">{{ $p.Title | markdownify }}</a>
+    <p>{{ partial "summary.html" $p }}</p>
+  </div>
+  <div class="note">
+    <span class="label"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "Jan 2, 2006" }}</time></span>
+    {{- if and .topic $topic }}<br><a class="in-topic" href="{{ "posts/" | relURL }}#{{ $topic | urlize }}">{{ $topic }}</a>{{ end }}
+  </div>
+</li>

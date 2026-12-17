@@ -1,0 +1,9 @@
+{{- define "main" }}
+<header class="row g-head list-head">
+  <div class="main"><h1>{{ .Title }}</h1></div>
+  <div class="note"><p>{{ len .Pages }} {{ cond (eq (len .Pages) 1) "page" "pages" }}. The <a href="{{ "posts/" | relURL }}">Guides page</a> groups every guide by topic.</p></div>
+</header>
+<ul class="rows">
+  {{- range .Pages.ByDate.Reverse }}{{ partial "guide-row.html" (dict "page" .) }}{{ end }}
+</ul>
+{{- end }}

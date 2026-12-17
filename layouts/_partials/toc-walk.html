@@ -1,0 +1,4 @@
+{{- range .list -}}
+  {{- if and .Title (eq .Level $.min) }}<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>{{ end -}}
+  {{- if lt .Level $.min }}{{ partial "toc-walk.html" (dict "list" .Headings "min" $.min) }}{{ end -}}
+{{- end -}}

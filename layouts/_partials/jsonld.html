@@ -1,0 +1,9 @@
+{{- /* Structured data, as the old theme had: a Person on the home page, a BlogPosting on guides. */ -}}
+{{- $id := site.Params.identity -}}
+{{- if .IsHome -}}
+{{- $sameAs := slice -}}
+{{- range $id.links }}{{ if hasPrefix .url "https://" }}{{ $sameAs = $sameAs | append .url }}{{ end }}{{ end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Person" "name" $id.name "jobTitle" "AI Support Engineer" "worksFor" (dict "@type" "Organization" "name" "University of Florida") "url" site.Home.Permalink "sameAs" $sameAs | jsonify | safeJS }}</script>
+{{- else if and .IsPage (eq .Section "posts") -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" (.Title | plainify) "description" (partial "description.html" .) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" (dict "@type" "Person" "name" $id.name "url" site.Home.Permalink) "mainEntityOfPage" .Permalink | jsonify | safeJS }}</script>
+{{- end -}}

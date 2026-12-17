@@ -1,0 +1,6 @@
+{{- /* Search index (kept from the old site at /index.json): one entry per guide. */ -}}
+{{- $out := slice -}}
+{{- range (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
+{{- $out = $out | append (dict "title" (.Title | plainify) "permalink" .Permalink "summary" (partial "summary.html" .) "topic" (partial "topic.html" .) "tags" (.Params.tags | default slice) "date" (.Date.Format "2006-01-02") "content" (.Plain | htmlUnescape)) -}}
+{{- end -}}
+{{- $out | jsonify -}}

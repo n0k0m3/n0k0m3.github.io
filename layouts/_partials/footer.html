@@ -1,0 +1,7 @@
+<footer class="foot">
+  <a href="{{ "index.xml" | absURL }}">RSS</a>
+  <a href="{{ site.Params.source }}">Source on GitHub</a>
+  {{- range site.Params.identity.links }}{{ if eq .name "Email" }}
+  <a href="{{ .url }}">Email</a>
+  {{- end }}{{ end }}
+</footer>

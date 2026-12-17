@@ -1,24 +1,13 @@
 {{- define "main" }}
-<div class="not-found" style="bottom:20%">404</div>
-<div
-  style="
-    position: absolute;
-    font-size: 16px;
-    font-weight: normal;
-    max-width: 80%;
-    margin: 20px auto 0;
-    bottom: 35%; /* adjust this value to position it as desired */
-    left: 0;
-    right: 0;
-    text-align: center;
-  "
->
-  <h1>Page not found 😞</h1>
-  <p>
-    Try using the <a href="/search" style="color: aqua">search</a> tool to find
-    what you're looking for or go back to
-    <a href="/" style="color: aqua">home page</a>.
-  </p>
-</div>
-
-{{- end }}{{/* end main */ -}}
+<header class="row g-head list-head">
+  <div class="main">
+    <h1>Page not found</h1>
+    <p class="dek">This page does not exist. It may have moved when the site changed.</p>
+    <form class="search" role="search" action="{{ "posts/" | relURL }}" method="get">
+      <label class="visually-hidden" for="q404">Search guides</label>
+      <input id="q404" name="q" type="search" placeholder="Search guides" autocomplete="off" spellcheck="false">
+    </form>
+    <p>Or open <a href="{{ "posts/" | relURL }}">all guides</a>, or go to the <a href="{{ "/" | relURL }}">home page</a>.</p>
+  </div>
+</header>
+{{- end }}

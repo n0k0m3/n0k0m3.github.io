@@ -1,0 +1,15 @@
+{{- /* Interactive Plotly chart from a JSON file next to the page. The chart fills the column width. */ -}}
+{{- $json := .Get "json" -}}
+{{- $height := .Get "height" | default "450" -}}
+<div id="{{ $json }}" class="plotly" style="height:{{ $height }}px"></div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+if (!window.Plotly) { document.getElementById({{ $json }}).textContent = 'The chart did not load.'; return; }
+Plotly.d3.json({{ $json }}, function (err, fig) {
+  if (err) { document.getElementById({{ $json }}).textContent = 'The chart did not load.'; return; }
+  delete fig.layout.width;
+  fig.layout.autosize = true;
+  Plotly.plot({{ $json }}, fig.data, fig.layout, {responsive: true});
+});
+});
+</script>

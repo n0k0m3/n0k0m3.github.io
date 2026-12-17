@@ -1,0 +1,6 @@
+{{- /* Returns a one-line plain summary: front matter, a submodule override, or the text before <!--more-->. */ -}}
+{{- $s := "" -}}
+{{- with .RawSummary }}{{ $s = . }}{{ end -}}
+{{- if not $s }}{{ with .File }}{{ with index hugo.Data.topics.overrides .Path }}{{ $s = .summary }}{{ end }}{{ end }}{{ end -}}
+{{- if not $s }}{{ $s = .Summary | plainify | htmlUnescape }}{{ end -}}
+{{- return (trim $s " \n" | truncate 220) -}}

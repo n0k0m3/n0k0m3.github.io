@@ -1,0 +1,3 @@
+{{- /* Author list of a publication, the owner in bold. Context: one entry of data/publications.yaml. */ -}}
+{{- $owner := .owner -}}
+{{- range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if eq $i $owner }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end -}}

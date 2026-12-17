@@ -1,0 +1,33 @@
+{{- define "main" }}
+{{- $posts := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+<header class="row g-head list-head">
+  <div class="main">
+    <h1>Guides</h1>
+    <form class="search" role="search" action="{{ "posts/" | relURL }}" method="get" hidden>
+      <label class="visually-hidden" for="q">Search guides</label>
+      <input id="q" name="q" type="search" placeholder="Search guides" autocomplete="off" spellcheck="false">
+    </form>
+    <p class="empty" id="empty" hidden>No guide matches “<span id="empty-q"></span>”. Try one word, such as docker.</p>
+  </div>
+  <div class="note">
+    <p class="label count" id="count" role="status" aria-live="polite">{{ len $posts }} guides in {{ len hugo.Data.topics.order }} topics</p>
+    <ul class="topic-list">
+      {{- range hugo.Data.topics.order }}<li><a href="#{{ . | urlize }}">{{ . }}</a></li>{{ end }}
+    </ul>
+    <p class="label"><a href="{{ "posts/index.xml" | relURL }}">RSS feed of the guides</a></p>
+  </div>
+</header>
+{{- range hugo.Data.topics.order }}
+{{- $topic := . }}
+<section class="topic-group" id="{{ $topic | urlize }}" aria-labelledby="h-{{ $topic | urlize }}">
+  <div class="row section-head">
+    <h2 class="main" id="h-{{ $topic | urlize }}">{{ $topic }}</h2>
+  </div>
+  <ul class="rows">
+    {{- range $posts }}{{ if eq (partial "topic.html" .) $topic }}
+    {{ partial "guide-row.html" (dict "page" .) }}
+    {{- end }}{{ end }}
+  </ul>
+</section>
+{{- end }}
+{{- end }}

@@ -1,0 +1,68 @@
+{{- define "main" }}
+{{- $topic := partial "topic.html" . }}
+{{- $updated := partial "updated.html" . }}
+{{- $long := or .Params.showtoc (gt .WordCount 1000) }}
+<article class="guide">
+  <header class="row g-head">
+    <div class="main">
+      {{- with $topic }}<a class="topic" href="{{ "posts/" | relURL }}#{{ . | urlize }}">{{ . }}</a>{{ end }}
+      <h1>{{ .Title | markdownify }}</h1>
+      {{- with .RawSummary }}<p class="dek">{{ . }}</p>{{ end }}
+    </div>
+    <ul class="note meta-list label">
+      <li>Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></li>
+      {{- if $updated }}<li>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time></li>{{ end }}
+      <li>{{ .ReadingTime }} min read</li>
+    </ul>
+  </header>
+
+  <div class="row g-body">
+    <div class="main">
+      {{- with .Params.series }}
+      {{- $series := . }}
+      {{- $parts := (where (where site.RegularPages "Section" "posts") "Params.series" $series).ByDate }}
+      <nav class="parts" aria-label="{{ $series }}, all parts">
+        <div class="label">{{ $series }}, {{ len $parts }} parts</div>
+        <ul>
+          {{- range $parts }}
+          <li>{{ if eq .RelPermalink $.RelPermalink }}<a href="{{ .RelPermalink }}" aria-current="page">{{ .Title | markdownify }}</a>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>{{ end }}</li>
+          {{- end }}
+        </ul>
+      </nav>
+      {{- end }}
+
+      {{- if $long }}{{ with partial "toc.html" . }}<details class="toc-narrow"><summary>Contents</summary>{{ . }}</details>{{ end }}{{ end }}
+      <div class="prose{{ if not .RawSummary }} lead{{ end }}">
+        {{ .Content }}
+      </div>
+
+      <section class="after" aria-labelledby="h-more">
+        {{- $more := slice }}
+        {{- range (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+          {{- if and (ne .RelPermalink $.RelPermalink) (eq (partial "topic.html" .) $topic) (lt (len $more) 3) }}{{ $more = $more | append . }}{{ end }}
+        {{- end }}
+        {{- if $more }}
+        <h2 id="h-more">More in {{ $topic }}</h2>
+        <ul class="rows">
+          {{- range $more }}{{ partial "guide-row.html" (dict "page" .) }}{{ end }}
+        </ul>
+        {{- end }}
+        {{- range hugo.Data.projects.groups }}{{ $gid := .id }}{{ range .items }}
+          {{- if eq .url $.RelPermalink }}
+        <p class="note uses">Listed on the <a href="{{ "projects/" | relURL }}#{{ $gid }}">Projects page</a> as {{ .name }}.</p>
+          {{- else if eq .guide $.RelPermalink }}
+        <p class="note uses">The project <a href="{{ .url | relURL }}">{{ .name }}</a> uses this setup.</p>
+          {{- end }}
+        {{- end }}{{ end }}
+        <div class="author">
+          {{- with resources.Get "me.png" }}{{ $i := .Fill "104x104 webp q82 Center" }}<img src="{{ $i.RelPermalink }}" width="52" height="52" alt="">{{ end }}
+          <p>Written by <a href="{{ "/" | relURL }}">{{ site.Params.identity.name }}</a>, AI Support Engineer at the University of Florida.</p>
+        </div>
+      </section>
+    </div>
+    <div class="note toc-wide">
+      {{- if $long }}{{ partial "toc.html" . }}{{ end }}
+    </div>
+  </div>
+</article>
+{{- end }}

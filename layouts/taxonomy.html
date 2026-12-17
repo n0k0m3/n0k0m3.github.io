@@ -1,0 +1,11 @@
+{{- define "main" }}
+<header class="row g-head list-head">
+  <div class="main"><h1>{{ .Title }}</h1></div>
+  <div class="note"><p>The <a href="{{ "posts/" | relURL }}">Guides page</a> groups every guide by topic.</p></div>
+</header>
+<ul class="rows">
+  {{- range .Pages.ByTitle }}
+  <li class="row"><div class="main"><a class="t" href="{{ .RelPermalink }}">{{ .Title }}</a></div><div class="note"><span class="label">{{ len .Pages }} {{ cond (eq (len .Pages) 1) "guide" "guides" }}</span></div></li>
+  {{- end }}
+</ul>
+{{- end }}

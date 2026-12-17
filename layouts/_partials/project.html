@@ -1,0 +1,22 @@
+{{- /* One project row. Params: p (entry of data/projects.yaml), home (bool). */ -}}
+{{- $p := .p }}
+<article class="row proj">
+  <div class="main">
+    <h3><a href="{{ $p.url | relURL }}">{{ $p.name }}</a></h3>
+    <p>{{ $p.text }}</p>
+    {{- if eq $p.chart "protondb" }}
+    <figure class="chart">{{ partial "protondb-chart.html" . }}</figure>
+    {{- end }}
+  </div>
+  <div class="note">
+    {{- with $p.tools }}<span class="label">{{ . }}</span>{{ end }}
+    <span class="more">
+      <a href="{{ $p.url | relURL }}">{{ $p.url_label | default (cond (hasPrefix $p.url "https://github.com/") "Repository" "Open") }}</a>
+      {{- with $p.guide }}{{ if ne . $p.url }}<a href="{{ . | relURL }}">Guide</a>{{ end }}{{ end }}
+      {{- range $p.more }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
+    </span>
+    {{- if eq $p.chart "protondb" }}
+    <span class="credit chart-note">Share of reports by distro family, Dec 2019 to Oct 2023. Arch-based: 38.0% to 47.8%. Debian-based: 51.2% to 36.4%.</span>
+    {{- end }}
+  </div>
+</article>

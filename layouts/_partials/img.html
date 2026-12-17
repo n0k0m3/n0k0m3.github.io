@@ -1,0 +1,19 @@
+{{- /* Responsive image from assets/ or a page bundle.
+       Params: res (image resource), alt, sizes, widths (slice), class, eager (bool),
+       link (bool: wrap in a link to the full-size original). */ -}}
+{{- $r := .res -}}
+{{- $widths := .widths | default (slice 480 800 1200 1600) -}}
+{{- $srcset := slice -}}
+{{- $fallback := $r -}}
+{{- range $widths -}}
+  {{- if le . $r.Width -}}
+    {{- $i := $r.Resize (printf "%dx webp q82" .) -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" $i.RelPermalink .) -}}
+    {{- $fallback = $i -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $srcset }}{{ $i := $r.Process "webp q82" }}{{ $srcset = slice (printf "%s %dw" $i.RelPermalink $r.Width) }}{{ $fallback = $i }}{{ end -}}
+{{- if .link }}<a class="fig-link" href="{{ $r.RelPermalink }}">{{ end -}}
+<img src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="{{ .alt }}"{{ with .class }} class="{{ . }}"{{ end }}{{ if not .eager }} loading="lazy"{{ end }} decoding="async">
+{{- if .link }}<span class="fig-hint"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M9.5 2.5h4v4M13.5 2.5 9 7M6.5 13.5h-4v-4M2.5 13.5 7 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fig-hint-text">Open full size</span></span></a>{{ end -}}
+{{- /* */ -}}
