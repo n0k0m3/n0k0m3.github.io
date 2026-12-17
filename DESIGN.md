@@ -42,9 +42,9 @@ typography:
     fontSize: "1.75rem"
     fontWeight: 500
     lineHeight: 1.2
-  entry:
+  project:
     fontFamily: "Newsreader, Georgia, serif"
-    fontSize: "1.4375rem"
+    fontSize: "1.3125rem"
     fontWeight: 500
     lineHeight: 1.3
   lead:
@@ -125,8 +125,8 @@ components:
 <!-- impeccable:design-map -->
 Name: Minh Nguyen
 Colors: primary: ember-link #A84B00; neutral: paper #F7F8F8; primary: nkm-orange #FB8600; neutral: ink #17191C; neutral: ink-muted #565C63
-Fonts: Newsreader (display, headline, section, title, entry, lead, body, row, note); Instrument Sans (label); IBM Plex Mono (code)
-Type sizes: display 4.25rem, headline 3.125rem, section 2rem, title 1.75rem, entry 1.4375rem, lead 1.375rem, body 1.25rem, row 1.1875rem, note 0.95rem, label 0.8125rem, code 0.875rem
+Fonts: Newsreader (display, headline, section, title, project, lead, body, row, note); Instrument Sans (label); IBM Plex Mono (code)
+Type sizes: display 4.25rem, headline 3.125rem, section 2rem, title 1.75rem, project 1.3125rem, lead 1.375rem, body 1.25rem, row 1.1875rem, note 0.95rem, label 0.8125rem, code 0.875rem
 Spacing: column-main 41rem, column-gap 3.5rem, column-margin 18.5rem, page-gutter 3rem, page-gutter-narrow 1.25rem, section 3rem
 Radius: control 3px, input 4px, photo 50%
 North Star: "The annotated paper"

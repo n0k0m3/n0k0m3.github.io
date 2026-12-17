@@ -42,9 +42,9 @@ typography:
     fontSize: "1.75rem"
     fontWeight: 500
     lineHeight: 1.2
-  entry:
+  project:
     fontFamily: "Newsreader, Georgia, serif"
-    fontSize: "1.4375rem"
+    fontSize: "1.3125rem"
     fontWeight: 500
     lineHeight: 1.3
   lead:
@@ -166,10 +166,10 @@ A cool white page, near-black ink, and one ember accent taken from the "nkm" mar
 - **Headline** (500, 3.125rem, 1.08): the title of a guide or a list page.
 - **Section** (500, 2rem, 1.15): the section headings of the home page and list pages. A topic group on the Guides page uses 1.625rem.
 - **Title** (500, 1.75rem, 1.2): the section headings inside a guide. The "More in topic" heading uses 1.5rem.
-- **Entry** (500, 1.4375rem, 1.3): the title of a publication. A project title uses 1.3125rem, one step down, because a project card is smaller.
+- **Project** (500, 1.3125rem, 1.3): the title of a project on the Projects page.
 - **Lead** (400, 1.375rem, 1.45): the summary under a guide title, and the first paragraph when a guide has no summary. The role line on the home page uses 1.5rem.
 - **Body** (400, 1.25rem, 1.6; 1.0625rem on phones): reading text, at most 41rem wide (about 70 characters).
-- **Row** (500, 1.1875rem, 1.35): the title in a list row, and the third heading level inside a guide.
+- **Row** (500, 1.1875rem, 1.35): the title in a list row (a guide or a paper), and the third heading level inside a guide.
 - **Note** (400, 0.95rem, 1.5): margin notes, in muted ink.
 - **Label** (500, 0.8125rem, tabular figures): dates, counts, tools, "Contents".
 
@@ -178,7 +178,8 @@ A cool white page, near-black ink, and one ember accent taken from the "nkm" mar
 ## Layout
 - One grid on every page: `minmax(0, 41rem)` main column, 3.5rem gap, 18.5rem margin column, inside a page of about 69rem with 3rem gutters.
 - Wide figures span both columns. Square figures stay in the main column, with their caption in the margin.
-- The guide's table of contents is sticky in the margin column on wide screens (posts with `showtoc`, or more than 1,000 words). On narrow screens it moves under the article.
+- The home page is the intro and the 5 latest guides, nothing else. Papers and projects live on their own pages, reached from the top menu.
+- The guide's table of contents is sticky in the margin column on wide screens (posts with `showtoc`, or more than 1,000 words). On narrow screens it folds into a "Contents" row above the article.
 - Breakpoints: 980px (one column, the margin follows its block), 640px (phone type sizes; a 4.5rem photo sits beside the name; the link list becomes one row; project rows get a 1px rule between them). Under 980px, the guide contents and the project group list fold into one row with a chevron.
 - Vertical rhythm: 3rem above a section rule, 1.25rem under a section heading, 0.9rem inside a list row.
 
@@ -195,7 +196,7 @@ Square by default. Small radii only on controls: 3px for buttons and inline code
 - **Search field.** 48px tall, white plate ground, 1px mid-grey border, ember border and outline on focus. It filters the list in place; with no match it says: No guide matches “query”. Try one word, such as docker.
 - **Code block with copy button.** Code ground, Plex Mono 0.875rem, horizontal scroll inside the block. The "Copy" button (32px) sits top right and says "Copied" in ember for 2 seconds.
 - **Series parts list.** Between rules, above the article: every part by title, the current one in ember and semibold.
-- **Signature: the figure entry.** A paper figure across both columns (or in the main column), the title under it, and the venue, authors, links and credit in the margin.
+- **Signature: the figure entry.** On the Research page, a paper figure across both columns (or in the main column), the title under it, and the venue, authors, links and credit in the margin.
 
 ## Do's and Don'ts
 ### Do:

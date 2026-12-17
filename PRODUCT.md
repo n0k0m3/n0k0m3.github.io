@@ -1,6 +1,6 @@
 # n0k0m3.github.io: design brief
 
-The owner answered two grill rounds on 2026-12-17 and accepted every recommendation. On the same day the owner picked look direction 1, "margin notes". `DESIGN.md` records the look.
+The owner answered two grill rounds on 2026-12-17 and accepted every recommendation. On the same day the owner picked look direction 1, "margin notes". `DESIGN.md` records the look. Later that day the owner asked for a clean home page: the intro and the 5 latest guides, nothing else.
 
 ## Jobs
 - Opened when:
@@ -45,9 +45,9 @@ Top nav: **Guides, Projects, Research, Resume**.
 | Small photo next to the name | Shows that a real person stands behind the guides. |
 | Bio, 2 or 3 sentences (draft below) | Gives the context that the role line cannot. |
 | Links: email, GitHub, LinkedIn, Resume (PDF) | The next step for the evaluator. |
-| Research: 4 selected publications (of 7 on the resume), each with one figure, the venue and the year | The strongest proof of work for an ML role. |
-| 4 featured projects | Proof of platform and data work. |
 | 5 latest guides, each with its topic | Shows that the writing is current, and gives returning readers a way in. |
+
+Research and Projects are one click away in the top menu, so the home page does not repeat them.
 
 Draft bio (the owner reviews it before the build ends):
 > I help researchers at the University of Florida train models on HiPerGator, the university's supercomputer, mostly with multi-node and multi-GPU jobs. I also teach NVIDIA Deep Learning Institute workshops on campus, and I build AI and platform systems for Technetium Engineering. My Ph.D. at Florida Tech was about representation learning for generative models, applied to health records, spacecraft and aviation safety. Here I also write guides about the homelab, containers and Linux setups that I run.
@@ -86,20 +86,19 @@ Topics, set in the `categories` front matter of the posts in this repo. The Prot
 |---|---|
 | 6 groups (deep learning, data analysis, MLOps, game reverse engineering, self-hosting, small tools) | Keeps the existing structure that the owner chose. |
 | Entry: name (linked to the repo), one line, the tools | Enough to judge the project and open it. |
-| Figure on the 4 featured projects | Real visuals where they exist. |
+| Chart on the ProtonDB analysis | A real visual where one exists. |
 | Link to the guide that came from the project | Joins projects and guides. |
-
-Featured projects: the Jupyter Docker image with Spark and Delta Lake, JupyterHub on bare-metal Kubernetes, the ProtonDB Linux analysis, and Vaultwarden on Cloudflare. The game reverse engineering, the WandB license generator, ReVanced, the torrent scrapers and the Disney Plus guide stay on the site, but not on the home page.
 
 ### Research page
 | Element | Job |
 |---|---|
 | Publications list: all 7 publications from the resume (4 journal articles, 3 conference and workshop papers), with title, authors (owner's name in bold), venue, year, and links | The list is what a researcher or a recruiter checks first. Today the page shows only 3 of them. |
+| Figures for the 2024 Gaussian splatting paper and the 2023 aviation safety paper, in their list entries | The strongest proof of work for an ML role. |
 | 3 write-ups (synthetic health records proposal, NeRF of space objects, mutation rates), each with one figure | The context behind the papers. The abstract text stays the same. The health records item is a proposal, not a publication. |
 | "Read the PDF" link in place of each embedded viewer | A PDF frame is 1,000px tall and often does not show on phones. |
 
 Cut (no job here): share buttons for 7 networks, word count, "Suggest Changes", the light/dark toggle, the tag list on posts, previous/next links by date, the embedded PDF viewers, the motto, "Powered by Hugo & PaperMod", the Archives and Tags pages in the nav, the separate About page, the home buttons that repeat the nav.
-Added (this site needs it): topic groups, the series parts list, "More in <topic>", the author note, figures from the papers and projects, links from projects to guides, a direct resume link in the nav.
+Added (this site needs it): topic groups, the series parts list, "More in <topic>", the author note, figures from the papers, the ProtonDB chart, links from projects to guides, a direct resume link in the nav.
 
 ## Complexity ledger
 | Interaction | What the user must know or do | Who carries it | How |
@@ -123,8 +122,8 @@ Not standard on purpose: none.
 | Series part | That part | none |
 | Related guide | The guide | none (the row shows the title and a one-line summary) |
 | Author note | Home page | none |
-| Paper (home, research) | Research page entry; the paper; the PDF; the DOI | none |
-| Project (home, projects) | Projects page entry; the repo; the guide that came from it | none |
+| Paper (research) | Research page entry; the paper; the PDF; the DOI | none |
+| Project (projects) | Projects page entry; the repo; the guide that came from it | none |
 Reverse links: a guide that came from a project names the project at its end (JupyterHub on bare-metal Kubernetes, ProtonDB analysis, Cloudflare Tunnel and Vaultwarden).
 
 ## Status and exits
@@ -165,11 +164,11 @@ Reverse links: a guide that came from a project names the project at its end (Ju
   AI Support Engineer ... Ph.D. ...      date, reading time
   bio (2-3 sentences)                    [parts 1-5 if series]
   email  GitHub  LinkedIn  Resume PDF    body (70ch) ......... | contents
-  Research: 4 papers with figures        code [Copy]           | (side column)
-  Projects: 4 featured                   More in <topic>: 3 rows
-  Latest guides: 5 rows                  author note
+  Latest guides: 5 rows                  code [Copy]           | (side column)
+                                         More in <topic>: 3 rows
+                                         author note
   ```
-- The one bold thing: the real figures from the papers and projects, large and uncropped on the home and research pages. The rest stays plain text with one accent color.
+- The one bold thing: the real figures from the papers, large and uncropped on the research page. The rest stays plain text with one accent color.
 - Motion: hover and focus feedback only, 150ms or less. No authored moment.
 
 ## Words
@@ -193,7 +192,7 @@ Reverse links: a guide that came from a project names the project at its end (Ju
 ## Assumptions
 - Most visits land on single guides from search engines, so the guide page gets the most care. (No analytics data.)
 - The role line comes from the resume copy dated July 2025. The owner confirmed it in the grill.
-- Figures for the papers come from the paper PDFs (the three MDPI papers are CC BY 4.0 and get a credit line; the arXiv paper and the proposal are the owner's own work). The home page shows the 2024 Gaussian splatting paper, the 2023 aviation safety paper, the 2023 NeRF paper and the 2022 mutation rates paper, because they have figures. Projects without a real figure get no figure. No illustrations or stock art.
+- Figures for the papers come from the paper PDFs (the three MDPI papers are CC BY 4.0 and get a credit line; the arXiv paper and the proposal are the owner's own work). The research list shows the figures of the 2024 Gaussian splatting paper and the 2023 aviation safety paper; the write-ups show the NeRF and mutation rates figures. Projects without a real figure get no figure. No illustrations or stock art.
 - The photo stays, small.
 - The footer holds RSS, the source on GitHub, and email.
 - The 404 page has one sentence, a search field, and a link to Guides.

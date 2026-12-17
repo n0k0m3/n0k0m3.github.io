@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T16:08:27+00:00",
+  "generatedAt": "2026-12-17T18:59:12+00:00",
   "title": "Design System: Minh Nguyen",
   "extensions": {
     "colorMeta": {
@@ -57,9 +57,9 @@
         "displayName": "Title",
         "purpose": "Section headings inside a guide."
       },
-      "entry": {
-        "displayName": "Entry",
-        "purpose": "Publication titles; project titles use one step down (1.3125rem)."
+      "project": {
+        "displayName": "Project",
+        "purpose": "Project titles on the Projects page."
       },
       "lead": {
         "displayName": "Lead",
@@ -71,7 +71,7 @@
       },
       "row": {
         "displayName": "Row",
-        "purpose": "Titles in list rows and third-level headings inside a guide."
+        "purpose": "Titles in list rows (guides and papers) and third-level headings inside a guide."
       },
       "note": {
         "displayName": "Margin note",
