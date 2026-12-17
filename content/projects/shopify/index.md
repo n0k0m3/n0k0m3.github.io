@@ -12,7 +12,7 @@ excerpt: "Data Science Challenge Solution for Shopify Fall 2022 Internship Appli
 plotly: true
 ---
 
-[Download Notebook](https://github.com/n0k0m3/n0k0m3.github.io/blob/main/_projects/shopify/datascience.ipynb){: .btn .btn--info }
+[Download the notebook](https://github.com/n0k0m3/n0k0m3.github.io/blob/main/content/projects/shopify/datascience.ipynb)
 
 **Note:** All graphs and plots are interactive. Feel free to zoom, pan, and edit the graphs for more granular details.
 
