@@ -1,6 +1,5 @@
-# Projects, in the 6 groups of the old projects pages. The text is a short rewrite of those pages
-# (draft for the owner to review, design/content-review.md). `featured: true` puts a project on the
-# home page. `old` is the old group page; it now redirects to /projects/ (content/projects/_index.md).
+# Projects, in the 6 groups of the old projects pages. The text is a short rewrite of those pages.
+# `old` is the old group page; it now redirects to /projects/ (content/projects/_index.md).
 groups:
   - id: deep-learning
     name: Deep learning
@@ -34,7 +33,6 @@ groups:
         url_label: Analysis
         text: Which Linux distributions people report from on ProtonDB since 2019, and whether the Steam Deck changed the mix. From December 2019 to October 2023, Arch-based distros rose from 38.0% to 47.8% of reports, and Debian-based distros fell from 51.2% to 36.4%.
         tools: Python, pandas, Plotly
-        featured: true
         chart: protondb
       - name: Spotify API Audio Feature Analysis
         url: https://github.com/n0k0m3/Spotify-API-Audio-Feature-Analysis
@@ -54,13 +52,11 @@ groups:
         url: https://github.com/n0k0m3/pyspark-notebook-deltalake-docker
         text: A Jupyter image that copies the Databricks runtime, with Spark/PySpark 3.2 and Delta Lake 1.1 on NVIDIA's RAPIDS base image. A monthly job rebuilds it from upstream jupyter/docker-stacks and pushes it to Docker Hub and ghcr.io.
         tools: Docker, Spark, Delta Lake, RAPIDS, GitHub Actions
-        featured: true
       - name: JupyterHub on bare-metal Kubernetes
         url: /posts/nets-deployment/nets-deployment-1/
         url_label: Guide, part 1
         text: The research cluster of the Neural Transmissions Lab at Florida Tech, with Kubernetes on Ubuntu Server, multi-user JupyterHub with GPUs, and Keycloak for access control. I built and ran it alone (2022–2024).
         tools: Kubernetes, NVIDIA DeepOps, JupyterHub, Keycloak
-        featured: true
         guide: /posts/nets-deployment/nets-deployment-1/
       - name: Docker container for Data Science
         url: https://github.com/n0k0m3/datascience-notebook-docker
@@ -101,7 +97,6 @@ groups:
         url: https://github.com/n0k0m3/vaultwarden_cloudflare
         text: A turn-key way to self-host Bitwarden through Cloudflare Tunnel, for people without a static IP.
         tools: Docker Compose, Vaultwarden, Cloudflare Tunnel
-        featured: true
         guide: /posts/networking/cloudflared-tunnel-setup/
       - name: Docker Compose for Docker-OSX
         url: https://github.com/n0k0m3/docker-osx-compose

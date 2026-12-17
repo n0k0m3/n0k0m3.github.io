@@ -1,5 +1,6 @@
 # The owner's publications, newest first. Source: content/resume/resume/references.bib (2025).
-# Links were checked on 2026-12-17. `home: true` puts the entry on the home page with its figure.
+# Links were checked on 2026-12-17. `figure` and `summary` show with the entry on the Research page.
+# The NeRF and mutation-rate papers have no figure here: their write-ups on that page show one.
 # `owner` is the index (from 0) of the owner in `authors`; the templates set that name in bold.
 - id: gsplat-2024
   title: "Characterizing Satellite Geometry via Accelerated 3D Gaussian Splatting"
@@ -12,7 +13,6 @@
   url: "https://www.mdpi.com/2226-4310/11/3/183"
   doi: "10.3390/aerospace11030183"
   summary: "3D Gaussian splatting learns a model of an unknown satellite fast enough to train on current spaceflight hardware."
-  home: true
   figure:
     src: "figures/gsplat-comparison.jpg"
     alt: "Grid of satellite renders: ground truth against NeRF, D-NeRF, Instant NeRF, 3DGS and 4DGS for four test cases"
@@ -42,7 +42,6 @@
   url: "https://www.mdpi.com/2226-4310/10/9/770"
   doi: "10.3390/aerospace10090770"
   summary: "ChatGPT writes incident synopses and names human factors in ASRS reports; the study compares them with safety analysts."
-  home: true
   figure:
     src: "figures/aviation-confusion.jpg"
     alt: "Normalized confusion matrix of human factors issues named by safety analysts and by ChatGPT"
@@ -82,12 +81,6 @@
   url: "https://arxiv.org/abs/2301.09060"
   url_label: "arXiv"
   pdf: "https://arxiv.org/pdf/2301.09060"
-  summary: "NeRF models of a spacecraft mock-up, built from 2D images taken in the ORION lab under different light."
-  home: true
-  figure:
-    src: "figures/nerf-renders.jpg"
-    alt: "Nine renders of a satellite mock-up from a NeRF model, on black"
-    caption: "Fig. 10. Model renders, green screen, 10% light"
 
 - id: symmetry-2022
   title: "Determination of Mutation Rates with Two Symmetric and Asymmetric Mutation Types"
@@ -99,11 +92,3 @@
   year: 2022
   url: "https://www.mdpi.com/2073-8994/14/8/1701"
   doi: "10.3390/sym14081701"
-  summary: "An estimator for mutation rates that converges in mean square and is asymptotically unbiased, also for two mutation types."
-  home: true
-  figure:
-    src: "figures/mutation-heatmap.jpg"
-    alt: "Greyscale heatmap of modified relative errors by generation and number of plates"
-    caption: "Fig. 2. Relative error by generation and plates"
-    credit: "Figure: Dshalalow et al. 2022, CC BY 4.0"
-    plate: true

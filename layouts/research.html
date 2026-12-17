@@ -15,15 +15,25 @@
   <div class="row section-head"><h2 class="main" id="h-pubs">Publications</h2></div>
   <ol class="rows pubs">
     {{- range hugo.Data.publications }}
+    {{- $fig := .figure }}
     <li class="row">
+      {{- if and $fig $fig.wide }}
+      <figure class="fig span{{ if $fig.plate }} plate{{ end }}">{{ partial "img.html" (dict "res" (resources.Get $fig.src) "alt" $fig.alt "sizes" "(min-width: 1100px) 1010px, 100vw" "link" true) }}</figure>
+      {{- end }}
       <div class="main">
+        {{- if and $fig (not $fig.wide) }}
+        <figure class="fig{{ if $fig.plate }} plate{{ end }}">{{ partial "img.html" (dict "res" (resources.Get $fig.src) "alt" $fig.alt "sizes" "(min-width: 1100px) 656px, 100vw" "link" true) }}</figure>
+        {{- end }}
         {{- $href := .url | default (printf "https://doi.org/%s" .doi) }}
         <a class="t" href="{{ $href }}">{{ .title }}</a>
         <p class="authors">{{ partial "authors.html" . }}</p>
+        {{- with .summary }}<p>{{ . }}</p>{{ end }}
       </div>
       <div class="note">
+        {{- with $fig }}<span class="cap-num">{{ .caption }}</span>{{ end }}
         <span class="venue">{{ .venue }}</span>{{ with .venue_detail }} {{ . }}{{ end }}, {{ .year }}
         {{ partial "publinks.html" . }}
+        {{- with $fig }}{{ with .credit }}<span class="credit">{{ . }}</span>{{ end }}{{ end }}
       </div>
     </li>
     {{- end }}

@@ -20,47 +20,6 @@
   </div>
 </section>
 
-{{- $pubs := where hugo.Data.publications "home" true }}
-<section id="research" aria-labelledby="h-research">
-  <div class="row section-head">
-    <h2 class="main" id="h-research">Research</h2>
-    <p class="note">{{ len $pubs }} of {{ len hugo.Data.publications }} publications. <a href="{{ "research/" | relURL }}">All publications and the health records proposal</a></p>
-  </div>
-  {{- range $pubs }}
-  {{- $fig := .figure }}
-  {{- $res := resources.Get $fig.src }}
-  <article class="row entry">
-    {{- if $fig.wide }}
-    <figure class="fig span{{ if $fig.plate }} plate{{ end }}">{{ partial "img.html" (dict "res" $res "alt" $fig.alt "sizes" "(min-width: 1100px) 1010px, 100vw" "link" true) }}</figure>
-    {{- end }}
-    <div class="main">
-      {{- if not $fig.wide }}
-      <figure class="fig{{ if $fig.plate }} plate{{ end }}">{{ partial "img.html" (dict "res" $res "alt" $fig.alt "sizes" "(min-width: 1100px) 656px, 100vw" "link" true) }}</figure>
-      {{- end }}
-      <h3><a href="{{ .url | default (printf "https://doi.org/%s" .doi) }}">{{ .title }}</a></h3>
-      <p>{{ .summary }}</p>
-    </div>
-    <div class="note">
-      <span class="cap-num">{{ $fig.caption }}</span>
-      <span class="venue">{{ .venue }}</span>{{ with .venue_detail }} {{ . }}{{ end }}, {{ .year }}
-      <span class="authors">{{ partial "authors.html" . }}</span>
-      {{ partial "publinks.html" . }}
-      {{- with $fig.credit }}<span class="credit">{{ . }}</span>{{ end }}
-    </div>
-  </article>
-  {{- end }}
-</section>
-
-<section id="projects" aria-labelledby="h-projects">
-  <div class="row section-head">
-    <h2 class="main" id="h-projects">Projects</h2>
-    <p class="note"><a href="{{ "projects/" | relURL }}">All projects, in {{ len hugo.Data.projects.groups }} groups</a></p>
-  </div>
-  {{- range hugo.Data.projects.groups }}{{ range where .items "featured" true }}
-  {{ partial "project.html" (dict "p" . "home" true) }}
-  {{- end }}{{ end }}
-</section>
-
 {{- $posts := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
 <section aria-labelledby="h-guides">
   <div class="row section-head">
