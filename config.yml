@@ -93,6 +93,14 @@ frontmatter:
     - date
     - publishDate
 
+# content/resume is the resume repository (a submodule). Publish only the files that a template asks for:
+# layouts/resume/single.html asks for resume.pdf.
+cascade:
+  - target:
+      path: "/resume"
+    build:
+      publishResources: false
+
 # Quarto
 ignoreFiles:
   - \.qmd$

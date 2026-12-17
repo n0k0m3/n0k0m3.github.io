@@ -1,10 +1,13 @@
 {{- define "main" }}
 {{- /* content/resume is a submodule, so this template replaces its body (an embedded PDF viewer). */ -}}
+{{- /* config.yml stops the publication of the other files of the submodule (LaTeX sources, cover letters,
+       application PDFs). The call of RelPermalink below is what publishes resume.pdf. */ -}}
+{{- $pdf := .Resources.Get "resume.pdf" }}
 <header class="row g-head list-head">
   <div class="main">
     <h1>Resume</h1>
     <p class="dek">Work history, education, skills and publications, in one PDF.</p>
-    <p class="download"><a href="{{ "resume/resume.pdf" | relURL }}">Download resume (PDF)</a></p>
+    <p class="download"><a href="{{ $pdf.RelPermalink }}">Download resume (PDF)</a></p>
   </div>
   <div class="note">
     <p>Also on this site: <a href="{{ "research/" | relURL }}">research</a>, <a href="{{ "projects/" | relURL }}">projects</a> and <a href="{{ "posts/" | relURL }}">guides</a>.</p>
