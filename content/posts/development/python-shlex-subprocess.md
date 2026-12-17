@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Development
+  - Code and data
 tags:
   - Python
   - subprocess

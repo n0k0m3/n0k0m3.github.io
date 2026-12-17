@@ -1,12 +1,14 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Setting up Arch
+  - Linux desktop
 tags:
   - Linux
 title: Setting up Arch - Part 5 - Bugs Fixes
 date: 2022-05-03
 lastmod: 2022-05-03
+summary: "OBS flicker on Intel graphics, and how to clear a Goodix fingerprint sensor."
+series: "Setting up Arch"
 ---
 
 ## OBS Studio flickering with Intel Graphics

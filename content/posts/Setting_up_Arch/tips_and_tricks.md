@@ -1,12 +1,14 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Setting up Arch
+  - Linux desktop
 tags:
   - Linux
 title: Setting up Arch - Part 4 - Tips and Tricks
 date: 2021-11-18
 lastmod: 2022-05-03
+summary: "fstab mounts with user permissions, and NTFS with the kernel NTFS3 driver."
+series: "Setting up Arch"
 ---
 
 ## `fstab` mount with user permssion

@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Gaming
+  - Gaming and media
 tags:
   - PS Vita
   - Game Preservation

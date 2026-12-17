@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Personal Projects
+  - Containers and Kubernetes
 tags:
   - Linux
   - GPU
@@ -10,6 +10,7 @@ tags:
 title: Tensorflow with GPU support in Docker
 date: 2021-05-02
 last_modified_at: 2022-04-24
+summary: "Run Jupyter and TensorFlow with GPU access in Docker on an Arch-based distro."
 ---
 
 Following guide was tested on EndeavourOS and Manjaro (Arch-based) Linux distro.

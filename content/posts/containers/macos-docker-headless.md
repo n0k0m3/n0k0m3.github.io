@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Containers
+  - Containers and Kubernetes
 tags:
   - Docker
   - macOS

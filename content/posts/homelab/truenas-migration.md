@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Homelab
+  - Homelab and networking
 tags:
   - TrueNAS
   - Proxmox

@@ -1,12 +1,14 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Setting up Arch
+  - Linux desktop
 tags:
   - Linux
 title: Setting up Arch - Part 3 - Post-Installation Setup
 date: 2021-11-17
 lastmod: 2022-06-19
+summary: "zsh4humans, Nextcloud, pacman and makepkg settings, and a package list to compare installs."
+series: "Setting up Arch"
 ---
 
 ## Install [`zsh4humans`](https://github.com/romkatv/zsh4humans)

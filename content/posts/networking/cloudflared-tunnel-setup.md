@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Networking
+  - Homelab and networking
 tags:
   - Cloudflare
   - SSH

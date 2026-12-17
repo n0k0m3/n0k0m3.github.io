@@ -1,12 +1,14 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Setting up Arch
+  - Linux desktop
 tags:
   - Linux
 title: "Setting up Arch - Part 2 - `systemd` hooks with FIDO2 unlock"
 date: 2021-11-16
 lastmod: 2022-05-03
+summary: "systemd init hooks, a Plymouth splash, and LUKS2 unlock with a FIDO2 key."
+series: "Setting up Arch"
 ---
 
 By default Arch-based distros uses `busybox` init, which doesn’t support some features comfort from `systemd`. This guide will help you to setup `systemd` hooks, switch encryption to LUKS2 for `systemd-cryptenroll`, use U2F/FIDO2 key to unlock at boot, and `Plymouth` for boot splash screen.

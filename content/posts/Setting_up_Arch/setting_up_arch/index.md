@@ -1,12 +1,14 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Setting up Arch
+  - Linux desktop
 tags:
   - Linux
 title: Setting up Arch - Part 1 - Swap on BTRFS
 date: 2021-11-15
 lastmod: 2023-01-16
+summary: "Hide GRUB at boot and add swap on BTRFS after the install."
+series: "Setting up Arch"
 ---
 
 This is setup on EndeavourOS/Manjaro, on barebone Arch should be a little bit different (install `yay` before all of these steps)

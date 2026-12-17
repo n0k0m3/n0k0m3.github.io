@@ -1,13 +1,14 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Personal Projects
+  - Gaming and media
 tags:
   - PSVita
   - Linux
 title: Guide for hacking PSVita on Linux
 date: 2022-03-14
 last_modified_at: 2022-04-24
+summary: "FinalHE, a YAMT exFAT mount, and xdelta3 patches, all from Linux."
 ---
 
 Follow instructions from https://guide.13375384.xyz/start or https://vita.hacks.guide/.

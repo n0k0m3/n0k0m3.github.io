@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Media
+  - Gaming and media
 tags:
   - Web-DL
   - Streaming

@@ -1,7 +1,7 @@
 ---
 excerpt_separator: "<!--more-->"
 categories:
-  - Kubernetes
+  - Containers and Kubernetes
 tags:
   - Kubernetes
   - Jupyter
@@ -9,6 +9,8 @@ tags:
   - Keycloak
 title: JupyterHub on Baremetal Kubernetes - Part 1 - Setting up cluster
 date: 2023-04-25
+headingShift: 1
+summary: "Build a bare-metal Kubernetes cluster with NVIDIA DeepOps, as the base for a multi-user JupyterHub."
 ---
 # Introduction
 
