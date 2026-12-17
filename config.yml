@@ -13,21 +13,24 @@ minify:
 
 params:
   env: production
-  description: "Minh Nguyen is an AI Support Engineer at the University of Florida. Research papers, projects, and guides about the homelab, containers and Linux."
+  description: "Minh Nguyen is an AI Support Engineer IV at the University of Florida. Research papers, projects, and guides about the homelab, containers and Linux."
   author: Minh Nguyen
   DateFormat: "January 2, 2006"
   images: ["me.png"]
 
-  # The home page identity block. The text is a draft for the owner to review (design/content-review.md).
+  # The home page identity block. The text follows the resume of 2026-12 (content/resume); the owner reviews it.
+  # `title` is the job title alone: the guide author note and the structured data use it.
   identity:
     name: Minh Nguyen
     handle: n0k0m3
-    role: "AI Support Engineer at the University of Florida. Ph.D. in Operations Research."
+    title: "AI Support Engineer IV"
+    role: "AI Support Engineer IV at the University of Florida. Ph.D. in Operations Research."
     place: "Gainesville, FL"
     bio: >-
-      I help researchers at the University of Florida train models on HiPerGator, the university’s
-      supercomputer, mostly with multi-node and multi-GPU jobs. I also teach NVIDIA Deep Learning
-      Institute workshops on campus, and I build AI and platform systems for Technetium Engineering.
+      I build AI applications with faculty and staff at UFIT Research Computing: an assistant that
+      searches patient safety projects, and a tool that classifies research awards by topic. I also
+      help researchers train models on HiPerGator, the university’s supercomputer, and I teach
+      NVIDIA Deep Learning Institute workshops.
       My Ph.D. at Florida Tech was about representation learning for generative models, applied to
       health records, spacecraft and aviation safety. Here I also write guides about the homelab,
       containers and Linux setups that I run.

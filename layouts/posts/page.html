@@ -56,7 +56,7 @@
         {{- end }}{{ end }}
         <div class="author">
           {{- with resources.Get "me.png" }}{{ $i := .Fill "104x104 webp q82 Center" }}<img src="{{ $i.RelPermalink }}" width="52" height="52" alt="">{{ end }}
-          <p>Written by <a href="{{ "/" | relURL }}">{{ site.Params.identity.name }}</a>, AI Support Engineer at the University of Florida.</p>
+          <p>Written by <a href="{{ "/" | relURL }}">{{ site.Params.identity.name }}</a>, {{ site.Params.identity.title }} at the University of Florida.</p>
         </div>
       </section>
     </div>

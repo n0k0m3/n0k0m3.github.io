@@ -62,6 +62,11 @@ groups:
         url: https://github.com/n0k0m3/datascience-notebook-docker
         text: A data science image based on the Jupyter docker-stack jupyter/datascience-notebook.
         tools: Docker, Jupyter
+      - name: MLPerf Training v6.1 on HiPerGator
+        url: https://it.ufl.edu/rc/about/news--features/2026/mlperf-training-2026/
+        url_label: UF news
+        text: I adapted NVIDIA training benchmarks to HiPerGator for the MLPerf Training v6.1 submission of the University of Florida.
+        tools: Slurm, Apptainer, PyTorch
 
   - id: game-re
     name: Game reverse engineering and data mining

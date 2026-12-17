@@ -1,7 +1,19 @@
-# The owner's publications, newest first. Source: content/resume/resume/references.bib (2025).
+# The owner's publications, newest first, in the order of the resume. Source: content/resume/resume/references.bib (2026-12).
 # Links were checked on 2026-12-17. `figure` and `summary` show with the entry on the Research page.
 # The NeRF and mutation-rate papers have no figure here: their write-ups on that page show one.
 # `owner` is the index (from 0) of the owner in `authors`; the templates set that name in bold.
+- id: ai4space-2026
+  title: "Post-Launch Capability Expansion of Vision-Language Models via Prompting for On-Orbit Spacecraft Inspection"
+  authors: ["Nicholas A. Welsh", "Lennon J. Shikhman", "Monty Nehru Attazs", "Seemanthini K. Putane", "Van Minh Nguyen", "Ryan T. White"]
+  owner: 4
+  venue: "AI4Space Workshop at CVPR 2026"
+  kind: workshop
+  year: 2026
+  url: "https://arxiv.org/abs/2606.15427"
+  url_label: "arXiv"
+  pdf: "https://arxiv.org/pdf/2606.15427"
+  summary: "A frozen vision-language model segments the parts of satellites that it did not see before from text prompts, so a new part type needs no new weights after launch."
+
 - id: gsplat-2024
   title: "Characterizing Satellite Geometry via Accelerated 3D Gaussian Splatting"
   authors: ["Van Minh Nguyen", "Emma Sandidge", "Trupti Mahendrakar", "Ryan T. White"]
@@ -30,6 +42,16 @@
   year: 2024
   url: "https://ceur-ws.org/Vol-3649/Paper5.pdf"
   url_label: "PDF"
+
+- id: promsemble-2024
+  title: "promSEMBLE: Hard Pattern Mining and Ensemble Learning for Detecting DNA Promoter Sequences"
+  authors: ["Bindi M. Nagda", "Van Minh Nguyen", "Ryan T. White"]
+  owner: 1
+  venue: "IEEE/ACM Transactions on Computational Biology and Bioinformatics"
+  venue_detail: "21 (1), 208–214"
+  kind: journal
+  year: 2024
+  doi: "10.1109/TCBB.2023.3339597"
 
 - id: aviation-2023
   title: "Examining the Potential of Generative Language Models for Aviation Safety Analysis: Case Study and Insights Using the Aviation Safety Reporting System (ASRS)"
@@ -60,16 +82,6 @@
   url: "https://arxiv.org/abs/2312.08299"
   url_label: "arXiv"
   doi: "10.1109/ICMLA58977.2023.00316"
-
-- id: promsemble-2023
-  title: "promSEMBLE: Hard Pattern Mining and Ensemble Learning for Detecting DNA Promoter Sequences"
-  authors: ["Bindi M. Nagda", "Van Minh Nguyen", "Ryan T. White"]
-  owner: 1
-  venue: "IEEE/ACM Transactions on Computational Biology and Bioinformatics"
-  venue_detail: "21 (1), 208–214"
-  kind: journal
-  year: 2023
-  doi: "10.1109/TCBB.2023.3339597"
 
 - id: nerf-2023
   title: "3D Reconstruction of Non-cooperative Resident Space Objects using Instant NGP-accelerated NeRF and D-NeRF"

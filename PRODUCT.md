@@ -41,7 +41,7 @@ Top nav: **Guides, Projects, Research, Resume**.
 | Element | Job on this screen |
 |---|---|
 | Name "Minh Nguyen" as the main heading | Recruiters search the real name. |
-| Role line: "AI Support Engineer at the University of Florida. Ph.D. in Operations Research." | Answers "what do they do now". |
+| Role line: "AI Support Engineer IV at the University of Florida. Ph.D. in Operations Research." | Answers "what do they do now". |
 | Small photo next to the name | Shows that a real person stands behind the guides. |
 | Bio, 2 or 3 sentences (draft below) | Gives the context that the role line cannot. |
 | Links: email, GitHub, LinkedIn, Resume (PDF) | The next step for the evaluator. |
@@ -50,7 +50,7 @@ Top nav: **Guides, Projects, Research, Resume**.
 Research and Projects are one click away in the top menu, so the home page does not repeat them.
 
 Draft bio (the owner reviews it before the build ends):
-> I help researchers at the University of Florida train models on HiPerGator, the university's supercomputer, mostly with multi-node and multi-GPU jobs. I also teach NVIDIA Deep Learning Institute workshops on campus, and I build AI and platform systems for Technetium Engineering. My Ph.D. at Florida Tech was about representation learning for generative models, applied to health records, spacecraft and aviation safety. Here I also write guides about the homelab, containers and Linux setups that I run.
+> I build AI applications with faculty and staff at UFIT Research Computing: an assistant that searches patient safety projects, and a tool that classifies research awards by topic. I also help researchers train models on HiPerGator, the university's supercomputer, and I teach NVIDIA Deep Learning Institute workshops. My Ph.D. at Florida Tech was about representation learning for generative models, applied to health records, spacecraft and aviation safety. Here I also write guides about the homelab, containers and Linux setups that I run.
 
 ### Guides page
 | Element | Job |
@@ -92,7 +92,7 @@ Topics, set in the `categories` front matter of the posts in this repo. The Prot
 ### Research page
 | Element | Job |
 |---|---|
-| Publications list: all 7 publications from the resume (4 journal articles, 3 conference and workshop papers), with title, authors (owner's name in bold), venue, year, and links | The list is what a researcher or a recruiter checks first. Today the page shows only 3 of them. |
+| Publications list: all 8 publications from the resume (4 journal articles, 4 conference and workshop papers), with title, authors (owner's name in bold), venue, year, and links | The list is what a researcher or a recruiter checks first. Today the page shows only 3 of them. |
 | Figures for the 2024 Gaussian splatting paper and the 2023 aviation safety paper, in their list entries | The strongest proof of work for an ML role. |
 | 3 write-ups (synthetic health records proposal, NeRF of space objects, mutation rates), each with one figure | The context behind the papers. The abstract text stays the same. The health records item is a proposal, not a publication. |
 | "Read the PDF" link in place of each embedded viewer | A PDF frame is 1,000px tall and often does not show on phones. |
@@ -191,7 +191,7 @@ Reverse links: a guide that came from a project names the project at its end (Ju
 
 ## Assumptions
 - Most visits land on single guides from search engines, so the guide page gets the most care. (No analytics data.)
-- The role line comes from the resume copy dated July 2025. The owner confirmed it in the grill.
+- The role line and the bio come from the resume of December 2026 (the owner was promoted to level IV in January 2026, and the work for Technetium Engineering ended in June 2025). The owner confirmed the earlier role line in the grill; the new text waits for a review.
 - Figures for the papers come from the paper PDFs (the three MDPI papers are CC BY 4.0 and get a credit line; the arXiv paper and the proposal are the owner's own work). The research list shows the figures of the 2024 Gaussian splatting paper and the 2023 aviation safety paper; the write-ups show the NeRF and mutation rates figures. Projects without a real figure get no figure. No illustrations or stock art.
 - The photo stays, small.
 - The footer holds RSS, the source on GitHub, and email.
