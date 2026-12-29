@@ -16,7 +16,7 @@ params:
   description: "Minh Nguyen is an AI Support Engineer IV at the University of Florida. Research papers, projects, and guides about the homelab, containers and Linux."
   author: Minh Nguyen
   DateFormat: "January 2, 2006"
-  images: ["me.png"]
+  images: ["me-social.jpg"]   # the preview image of a shared link: 1200x1200, because me.png is 12.6 MB
 
   # The home page identity block. The text follows the resume of 2026-12 (content/resume); the owner reviews it.
   # `title` is the job title alone: the guide author note and the structured data use it.
