@@ -20,7 +20,11 @@
 {{- partial "schema.html" . }}
 {{- partial "jsonld.html" . }}
 {{- if .Params.plotly }}
-<script src="https://cdn.plot.ly/plotly-1.58.5.min.js" defer></script>
+{{- /* `plotly` names the smallest Plotly bundle that has the chart types of the page: "basic" (scatter, bar, pie)
+       or "cartesian" (also histogram). `true` loads the full bundle. Submodule posts set it in data/topics.yaml. */}}
+{{- $bundle := .Params.plotly }}
+{{- with .File }}{{ with index hugo.Data.topics.overrides .Path }}{{ with .plotly }}{{ $bundle = . }}{{ end }}{{ end }}{{ end }}
+<script src="https://cdn.plot.ly/plotly-{{ if ne $bundle true }}{{ $bundle }}-{{ end }}1.58.5.min.js" defer></script>
 {{- end }}
 {{- if hugo.IsProduction }}
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "efc7fbe713804db68ea051c0c38b9885"}'></script><!-- End Cloudflare Web Analytics -->

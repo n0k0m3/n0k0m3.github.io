@@ -13,5 +13,6 @@ overrides:
     topic: Code and data
     summary: Which distros ProtonDB reports come from, and if the Steam Deck changed the mix.
     headingShift: -1   # its sections start at ###
+    plotly: basic      # its charts are all scatter charts
 
 # Old category pages redirect to the Guides page (aliases in content/posts/_index.md).
