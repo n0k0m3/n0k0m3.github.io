@@ -9,7 +9,7 @@ tags:
   - SteamOS
 title: Shopify Fall 2022 Data Science Intern Challenge
 excerpt: "Data Science Challenge Solution for Shopify Fall 2022 Internship Application" 
-plotly: true
+plotly: cartesian
 ---
 
 [Download the notebook](https://github.com/n0k0m3/n0k0m3.github.io/blob/main/content/projects/shopify/datascience.ipynb)
